@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>隐私政策 - RecallBox</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="icon" href="images/recallbox.png" type="image/png">
+    <style>
+        body {
+            background: #FFFFFF;
+            min-height: 100vh;
+        }
+
+        .privacy-hero {
+            background: #FBFBFD;
+            padding: 140px 0 80px;
+            text-align: center;
+            position: relative;
+            border-bottom: 0.5px solid rgba(0, 0, 0, 0.08);
+        }
+
+        .privacy-hero .container {
+            position: relative;
+            z-index: 2;
+        }
+
+        .app-icon-large {
+            width: 100px;
+            height: 100px;
+            border-radius: 22px;
+            margin-bottom: 24px;
+            box-shadow: none;
+            transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .app-icon-large:hover {
+            transform: scale(1.02);
+            box-shadow: none;
+        }
+
+        .privacy-hero h1 {
+            font-size: 3.5rem;
+            color: var(--dark-color);
+            margin-bottom: 12px;
+            text-shadow: none;
+            font-weight: 700;
+            letter-spacing: -0.02em;
+        }
+
+        .privacy-hero p {
+            font-size: 1.25rem;
+            color: var(--text-secondary);
+            margin-bottom: 0;
+            font-weight: 400;
+        }
+        
+        .privacy-content {
+            padding: 100px 0;
+            max-width: 800px;
+            margin: 0 auto;
+            background: transparent;
+            border-radius: 0;
+            box-shadow: none;
+            position: relative;
+            z-index: 3;
+            margin-top: 0;
+        }
+        
+        .privacy-content .container {
+            padding: 0 40px;
+        }
+        
+        .privacy-content h2 {
+            font-size: 2rem;
+            margin-top: 56px;
+            margin-bottom: 20px;
+            color: var(--dark-color);
+            position: relative;
+            padding-left: 0;
+            font-weight: 700;
+            letter-spacing: -0.01em;
+        }
+
+        .privacy-content h2:first-of-type {
+            margin-top: 0;
+        }
+
+        .privacy-content h2::before {
+            display: none;
+        }
+        
+        .privacy-content h3 {
+            font-size: 1.375rem;
+            margin-top: 32px;
+            margin-bottom: 16px;
+            color: var(--dark-color);
+            font-weight: 600;
+            letter-spacing: -0.01em;
+        }
+        
+        .privacy-content p, .privacy-content ul {
+            margin-bottom: 20px;
+            line-height: 1.6;
+            font-size: 1.0625rem;
+            color: var(--text-color);
+            font-weight: 400;
+        }
+        
+        .privacy-content ul {
+            padding-left: 24px;
+        }
+        
+        .privacy-content ul li {
+            margin-bottom: 12px;
+            position: relative;
+        }
+
+        .privacy-content ul li::marker {
+            color: var(--text-secondary);
+        }
+        
+        .privacy-content .last-updated {
+            margin-top: 64px;
+            font-style: normal;
+            color: var(--text-secondary);
+            text-align: center;
+            padding: 0;
+            background: transparent;
+            border-radius: 0;
+            border: none;
+            font-size: 0.9375rem;
+        }
+        
+        .back-to-home {
+            display: inline-block;
+            margin-top: 48px;
+            background: var(--primary-color);
+            color: white;
+            padding: 12px 28px;
+            border-radius: 20px;
+            font-weight: 500;
+            text-decoration: none;
+            transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+            box-shadow: none;
+            font-size: 0.95rem;
+        }
+
+        .back-to-home:hover {
+            transform: translateY(-1px);
+            box-shadow: 0 4px 12px rgba(0, 122, 255, 0.3);
+            color: white;
+        }
+
+        .highlight-box {
+            background: #F0FDF4;
+            border-left: 3px solid var(--recallbox-primary);
+            padding: 24px;
+            margin: 40px 0;
+            border-radius: 0 12px 12px 0;
+            box-shadow: none;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .highlight-box::before {
+            display: none;
+        }
+
+        .highlight-box h3 {
+            margin-top: 0;
+            margin-bottom: 12px;
+            color: var(--dark-color);
+            display: block;
+            font-weight: 600;
+        }
+
+        .highlight-box h3::before {
+            display: none;
+        }
+
+        .highlight-box p {
+            margin-bottom: 0;
+        }
+
+        .section-divider {
+            height: 0.5px;
+            background: rgba(0, 0, 0, 0.08);
+            margin: 48px 0;
+            border-radius: 0;
+        }
+
+        /* 响应式设计 */
+        @media (max-width: 768px) {
+            .privacy-hero {
+                padding: 120px 0 60px;
+            }
+
+            .privacy-hero h1 {
+                font-size: 2.5rem;
+            }
+
+            .privacy-content {
+                margin-top: 0;
+                border-radius: 0;
+            }
+
+            .privacy-content .container {
+                padding: 0 24px;
+            }
+
+            .privacy-content h2 {
+                font-size: 1.75rem;
+            }
+
+            .app-icon-large {
+                width: 80px;
+                height: 80px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo">
+                <a href="index.html" class="logo-link">
+                    <img src="images/recallbox.png" alt="RecallBox Logo" class="app-logo">
+                    <h1>RecallBox</h1>
+                </a>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">首页</a></li>
+                    <li><a href="index.html#recallbox">了解应用</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="privacy-hero">
+        <div class="container">
+            <img src="images/recallbox.png" alt="RecallBox" class="app-icon-large">
+            <h1>隐私政策</h1>
+            <p>RecallBox - 智能截图管理与知识整理应用</p>
+        </div>
+    </section>
+
+    <section class="privacy-content">
+        <div class="container">
+        
+            <div class="highlight-box">
+                <h3>重要说明</h3>
+                <p><strong>RecallBox 是一款智能截图管理与知识整理应用。我们高度重视您的隐私，所有AI分析处理均在安全的环境中进行。服务器会进行分析处理，但不会储存您的隐私数据。您的截图和文本数据不会被用于训练AI模型或分享给第三方。</strong></p>
+            </div>
+
+            <div class="section-divider"></div>
+
+            <h2>RecallBox 重视您的隐私</h2>
+            <p>在 RecallBox，您的隐私是我们的首要任务。RecallBox 是一款智能截图管理与知识整理应用，通过先进的AI技术为您提供智能截图分析、知识卡片生成和待办提醒功能，同时严格保护您的个人数据。</p>
+            <p>我们采用<strong>隐私优先</strong>的设计理念，确保您的数据在处理过程中得到最大程度的保护。</p>
+        
+            <h2>AI功能与数据处理</h2>
+            <p>RecallBox 的核心AI功能包括：</p>
+            <ul>
+                <li><strong>截图内容分析</strong> — AI自动分析截图内容类型，识别文本、时间、日期等信息。</li>
+                <li><strong>知识卡片生成</strong> — 将截图转化为结构化的知识卡片，包含标题、标签和详细信息。</li>
+                <li><strong>时间与日程识别</strong> — 从截图中识别时间、截止日期与日程线索，自动创建待办与提醒。</li>
+                <li><strong>剪切板内容分析</strong> — 自动分析剪切板文本的价值，判断是否值得保存。</li>
+            </ul>
+            <p>为了提供这些AI功能，RecallBox 需要访问您的照片库和剪切板。我们承诺：</p>
+            <ul>
+                <li>所有截图和文本数据仅通过https加密连接传输到安全的AI服务进行处理。</li>
+                <li><strong>服务器会进行分析处理，但不会储存您的隐私数据</strong>。分析完成后，数据会立即从处理服务器中删除。</li>
+                <li>您的数据<strong>不会被用于训练AI模型</strong>，也不会被存储在我们的服务器上。</li>
+                <li>我们不会将您的数据分享给任何第三方。</li>
+            </ul>
+
+            <h2>网络连接与数据安全</h2>
+            <p>为了提供AI驱动的智能功能，RecallBox 需要网络连接来访问AI服务。我们采用以下安全措施：</p>
+            <ul>
+                <li><strong>临时处理</strong> — 所有数据仅用于临时分析处理，分析完成后立即删除，不进行长期存储。</li>
+                <li><strong>最小化数据传输</strong> — 仅传输AI处理所需的最小数据量，不传输完整的原始截图。</li>
+                <li><strong>加密传输</strong> — 所有数据传输均通过https加密连接进行，确保传输安全。</li>
+                <li><strong>隐私保护</strong> — 所有AI处理均在符合隐私法规的安全环境中进行。</li>
+            </ul>
+            <p>除了AI服务外，RecallBox 还可能在下述情况下访问网络：</p>
+            <ul>
+                <li><strong>位置服务</strong> — 如果用户启用，则使用 Apple 官方 API 检索位置数据。</li>
+                <li><strong>iCloud 照片访问</strong> — 当下载存储在 iCloud 中的照片时。</li>
+                <li><strong>App Store 连接</strong> — 用于购买或链接到 App Store 页面。</li>
+            </ul>
+
+            <h2>数据存储与本地处理</h2>
+            <p>虽然AI功能需要网络连接，但RecallBox 仍然采用本地优先的设计：</p>
+            <ul>
+                <li>所有截图和知识卡片的原始数据始终存储在您的设备上，不会上传到云端。</li>
+                <li>知识卡片、标签、待办事项等本地数据完全存储在您的设备上。</li>
+                <li>您可以随时在设备上查看和管理所有本地数据。</li>
+                <li>剪切板监控功能仅在本地设备上运行，不会上传剪切板内容到服务器。</li>
+            </ul>
+            <p><strong>关于AI分析功能：</strong>当您使用AI分析功能时，我们会将截图或文本发送到服务器进行分析。但请放心，<strong>服务器仅进行临时分析处理，分析完成后会立即删除数据，不会储存您的隐私数据</strong>。我们严格遵循"分析但不储存"的原则，确保您的隐私安全。</p>
+
+            <h2>剪切板监控</h2>
+            <p>RecallBox 提供剪切板监控功能，帮助您快速保存重要内容：</p>
+            <ul>
+                <li>剪切板监控仅在您的设备本地运行，不会上传剪切板内容到服务器。</li>
+                <li>当您复制文本时，应用会在本地分析其价值，判断是否值得保存。</li>
+                <li>只有在您确认保存时，相关内容才会被转换为知识卡片存储在本地设备上。</li>
+                <li>如果您选择使用AI分析剪切板内容，相关内容会临时发送到服务器进行分析，但分析完成后会立即删除，不会储存。</li>
+            </ul>
+
+            <h2>您的权利</h2>
+            <p>您对您的数据拥有完全的控制权：</p>
+            <ul>
+                <li>您可以随时在系统设置中撤销照片库访问权限。</li>
+                <li>您可以随时关闭剪切板监控功能。</li>
+                <li>您可以随时删除应用及其所有本地数据。</li>
+                <li>您可以选择不使用需要网络连接的AI功能。</li>
+                <li>您可以随时导出或删除您的知识卡片和待办事项。</li>
+            </ul>
+
+            <h2>我们的承诺</h2>
+            <p>RecallBox 的创作者和您一样重视隐私。从AI处理的安全措施到权限控制的每一个设计决定，都是为了确保您的数据始终保持安全、私密。我们承诺：</p>
+            <ul>
+                <li><strong>服务器会进行分析处理，但不会储存您的隐私数据</strong>。</li>
+                <li>不会将您的数据用于任何商业目的。</li>
+                <li>不会与第三方分享您的数据。</li>
+                <li>不会使用您的数据训练AI模型。</li>
+            </ul>
+
+            <div class="highlight-box">
+                <h3>总结</h3>
+                <p>RecallBox 是一款智能截图管理与知识整理应用，采用"隐私优先"的设计理念。虽然AI功能需要网络连接，但我们严格遵循"分析但不储存"的原则，确保服务器仅进行临时分析处理，分析完成后立即删除数据，不会储存您的隐私数据。您可以放心使用本应用享受智能截图管理和知识整理体验。</p>
+            </div>
+            
+            <div class="section-divider"></div>
+            
+            <p class="last-updated">最后更新日期：2025年1月</p>
+            
+            <a href="index.html" class="back-to-home">返回首页</a>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-bottom">
+                <p>&copy; 2025 RecallBox. 保留所有权利. | <a href="recallbox-privacy-policy.html">隐私政策</a> | <a href="mailto:sculuo96@gmail.com">联系我们</a></p>
+                <div class="social-icons">
+                    <a href="https://github.com/luome" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                    <a href="https://twitter.com/sculuo96" aria-label="Twitter/X"><i class="fab fa-x-twitter"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
+

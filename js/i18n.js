@@ -7,6 +7,7 @@ const translations = {
             silens: "Silens",
             ondoku: "OnDoku 音读",
             linellae: "Linellae",
+            recallbox: "RecallBox",
             privacy: "隐私政策"
         },
         // Hero 区域
@@ -15,12 +16,13 @@ const translations = {
             subtitle: "精心打造的智能应用，让学习与信息管理更高效。",
             silensBtn: "了解 Silens",
             ondokuBtn: "了解 OnDoku 音读",
-            linellaeBtn: "了解 Linellae"
+            linellaeBtn: "了解 Linellae",
+            recallboxBtn: "了解 RecallBox"
         },
         // 应用概览
         appsOverview: {
             title: "我们的应用",
-            subtitle: "三款精心打造的应用，满足您不同的需求"
+            subtitle: "四款精心打造的应用，满足您不同的需求"
         },
         // Silens
         silens: {
@@ -61,13 +63,28 @@ const translations = {
                 search: "强大的搜索功能"
             }
         },
+        // RecallBox
+        recallbox: {
+            title: "RecallBox",
+            subtitle: "智能截图管理与知识整理应用",
+            description: "RecallBox 是一款智能截图管理与知识整理应用，自动扫描相册截图，支持 Shortcuts 导入或手动选择，按时间线排序浏览。通过 AI 分析生成结构化知识卡片，识别时间与日程线索自动创建待办提醒，支持全文搜索、标签分类、归档星标等整理方式，并提供剪切板监控功能，一键将重要内容转为知识卡片。",
+            features: {
+                images: "智能截图管理与时间线浏览",
+                brain: "AI 自动分析生成知识卡片",
+                calendar: "自动识别时间创建待办提醒",
+                search: "全文搜索与标签分类管理",
+                clipboard: "剪切板监控智能保存"
+            },
+            comingSoon: "即将上线"
+        },
         // 页脚
         footer: {
             rights: "保留所有权利",
             contact: "联系我们",
             silensPrivacy: "Silens 隐私声明",
             ondokuPrivacy: "OnDoku 隐私政策",
-            linellaePrivacy: "Linellae 隐私政策"
+            linellaePrivacy: "Linellae 隐私政策",
+            recallboxPrivacy: "RecallBox 隐私政策"
         }
     },
     en: {
@@ -76,6 +93,7 @@ const translations = {
             silens: "Silens",
             ondoku: "OnDoku",
             linellae: "Linellae",
+            recallbox: "RecallBox",
             privacy: "Privacy Policy"
         },
         hero: {
@@ -83,11 +101,12 @@ const translations = {
             subtitle: "Carefully crafted intelligent applications to make learning and information management more efficient.",
             silensBtn: "Learn about Silens",
             ondokuBtn: "Learn about OnDoku",
-            linellaeBtn: "Learn about Linellae"
+            linellaeBtn: "Learn about Linellae",
+            recallboxBtn: "Learn about RecallBox"
         },
         appsOverview: {
             title: "Our Apps",
-            subtitle: "Three carefully crafted applications to meet your different needs"
+            subtitle: "Four carefully crafted applications to meet your different needs"
         },
         silens: {
             title: "Silens",
@@ -125,12 +144,26 @@ const translations = {
                 search: "Powerful search functionality"
             }
         },
+        recallbox: {
+            title: "RecallBox",
+            subtitle: "Smart Screenshot Management and Knowledge Organization App",
+            description: "RecallBox is an intelligent screenshot management and knowledge organization app that automatically scans screenshots in your photo library, supports importing via Shortcuts or manual selection, and organizes screenshots chronologically in a timeline. Through AI analysis, it generates structured knowledge cards, identifies times and schedule cues to automatically create todos and reminders, supports full-text search, tag classification, archiving and starring, plus clipboard monitoring that converts important content into knowledge cards with one tap.",
+            features: {
+                images: "Smart screenshot management and timeline browsing",
+                brain: "AI automatic analysis to generate knowledge cards",
+                calendar: "Auto-identify times to create todo reminders",
+                search: "Full-text search and tag classification management",
+                clipboard: "Clipboard monitoring for smart saving"
+            },
+            comingSoon: "Coming Soon"
+        },
         footer: {
             rights: "All rights reserved",
             contact: "Contact Us",
             silensPrivacy: "Silens Privacy Statement",
             ondokuPrivacy: "OnDoku Privacy Policy",
-            linellaePrivacy: "Linellae Privacy Policy"
+            linellaePrivacy: "Linellae Privacy Policy",
+            recallboxPrivacy: "RecallBox Privacy Policy"
         }
     },
     ja: {
@@ -139,6 +172,7 @@ const translations = {
             silens: "Silens",
             ondoku: "OnDoku 音読",
             linellae: "Linellae",
+            recallbox: "RecallBox",
             privacy: "プライバシーポリシー"
         },
         hero: {
@@ -146,11 +180,12 @@ const translations = {
             subtitle: "学習と情報管理をより効率的にする、慎重に作られたインテリジェントアプリケーション。",
             silensBtn: "Silensについて",
             ondokuBtn: "OnDoku 音読について",
-            linellaeBtn: "Linellaeについて"
+            linellaeBtn: "Linellaeについて",
+            recallboxBtn: "RecallBoxについて"
         },
         appsOverview: {
             title: "私たちのアプリ",
-            subtitle: "あなたの異なるニーズを満たす3つの慎重に作られたアプリケーション"
+            subtitle: "あなたの異なるニーズを満たす4つの慎重に作られたアプリケーション"
         },
         silens: {
             title: "Silens",
@@ -188,12 +223,26 @@ const translations = {
                 search: "強力な検索機能"
             }
         },
+        recallbox: {
+            title: "RecallBox",
+            subtitle: "スマートスクリーンショット管理と知識整理アプリ",
+            description: "RecallBoxは、フォトライブラリ内のスクリーンショットを自動的にスキャンし、Shortcuts経由でのインポートや手動選択をサポートし、時系列で整理して閲覧できるインテリジェントなスクリーンショット管理と知識整理アプリです。AI分析で構造化された知識カードを生成し、時間とスケジュールの手がかりを識別して自動的にToDoとリマインダーを作成。全文検索、タグ分類、アーカイブ、スター機能をサポートし、クリップボード監視により重要なコンテンツをワンタップで知識カードに変換します。",
+            features: {
+                images: "スマートスクリーンショット管理とタイムライン閲覧",
+                brain: "AI自動分析による知識カード生成",
+                calendar: "時間を自動識別してToDoリマインダーを作成",
+                search: "全文検索とタグ分類管理",
+                clipboard: "クリップボード監視によるスマート保存"
+            },
+            comingSoon: "近日公開"
+        },
         footer: {
             rights: "全著作権所有",
             contact: "お問い合わせ",
             silensPrivacy: "Silens プライバシー声明",
             ondokuPrivacy: "OnDoku プライバシーポリシー",
-            linellaePrivacy: "Linellae プライバシーポリシー"
+            linellaePrivacy: "Linellae プライバシーポリシー",
+            recallboxPrivacy: "RecallBox プライバシーポリシー"
         }
     }
 };
@@ -223,6 +272,7 @@ function updatePageContent() {
         'nav-silens': t.nav.silens,
         'nav-ondoku': t.nav.ondoku,
         'nav-linellae': t.nav.linellae,
+        'nav-recallbox': t.nav.recallbox,
         'nav-privacy': t.nav.privacy
     };
     
@@ -244,9 +294,11 @@ function updatePageContent() {
     const navSilensPrivacy = document.getElementById('nav-silens-privacy');
     const navOndokuPrivacy = document.getElementById('nav-ondoku-privacy');
     const navLinellaePrivacy = document.getElementById('nav-linellae-privacy');
+    const navRecallboxPrivacy = document.getElementById('nav-recallbox-privacy');
     if (navSilensPrivacy) navSilensPrivacy.textContent = t.footer.silensPrivacy;
     if (navOndokuPrivacy) navOndokuPrivacy.textContent = t.footer.ondokuPrivacy;
     if (navLinellaePrivacy) navLinellaePrivacy.textContent = t.footer.linellaePrivacy;
+    if (navRecallboxPrivacy) navRecallboxPrivacy.textContent = t.footer.recallboxPrivacy;
     
     // 更新 Hero 区域
     const heroTitle = document.getElementById('hero-title');
@@ -254,12 +306,14 @@ function updatePageContent() {
     const silensBtn = document.getElementById('hero-silens-btn');
     const ondokuBtn = document.getElementById('hero-ondoku-btn');
     const linellaeBtn = document.getElementById('hero-linellae-btn');
+    const recallboxBtn = document.getElementById('hero-recallbox-btn');
     
     if (heroTitle) heroTitle.textContent = t.hero.title;
     if (heroSubtitle) heroSubtitle.textContent = t.hero.subtitle;
     if (silensBtn) silensBtn.textContent = t.hero.silensBtn;
     if (ondokuBtn) ondokuBtn.textContent = t.hero.ondokuBtn;
     if (linellaeBtn) linellaeBtn.textContent = t.hero.linellaeBtn;
+    if (recallboxBtn) recallboxBtn.textContent = t.hero.recallboxBtn;
     
     // 更新应用概览
     const appsTitle = document.getElementById('apps-title');
@@ -327,18 +381,41 @@ function updatePageContent() {
         linellaeFeatures[3].querySelector('span').textContent = t.linellae.features.search;
     }
     
+    // 更新 RecallBox
+    const recallboxTitle = document.getElementById('recallbox-title');
+    const recallboxSubtitle = document.getElementById('recallbox-subtitle');
+    const recallboxDesc = document.getElementById('recallbox-description');
+    const recallboxComingSoon = document.getElementById('recallbox-coming-soon');
+    
+    if (recallboxTitle) recallboxTitle.textContent = t.recallbox.title;
+    if (recallboxSubtitle) recallboxSubtitle.textContent = t.recallbox.subtitle;
+    if (recallboxDesc) recallboxDesc.textContent = t.recallbox.description;
+    if (recallboxComingSoon) recallboxComingSoon.textContent = t.recallbox.comingSoon;
+    
+    // 更新 RecallBox 特性列表
+    const recallboxFeatures = document.querySelectorAll('#recallbox-features li');
+    if (recallboxFeatures.length >= 5) {
+        recallboxFeatures[0].querySelector('span').textContent = t.recallbox.features.images;
+        recallboxFeatures[1].querySelector('span').textContent = t.recallbox.features.brain;
+        recallboxFeatures[2].querySelector('span').textContent = t.recallbox.features.calendar;
+        recallboxFeatures[3].querySelector('span').textContent = t.recallbox.features.search;
+        recallboxFeatures[4].querySelector('span').textContent = t.recallbox.features.clipboard;
+    }
+    
     // 更新页脚
     const footerRights = document.getElementById('footer-rights');
     const footerContact = document.getElementById('footer-contact');
     const footerSilensPrivacy = document.getElementById('footer-silens-privacy');
     const footerOndokuPrivacy = document.getElementById('footer-ondoku-privacy');
     const footerLinellaePrivacy = document.getElementById('footer-linellae-privacy');
+    const footerRecallboxPrivacy = document.getElementById('footer-recallbox-privacy');
     
     if (footerRights) footerRights.textContent = t.footer.rights;
     if (footerContact) footerContact.textContent = t.footer.contact;
     if (footerSilensPrivacy) footerSilensPrivacy.textContent = t.footer.silensPrivacy;
     if (footerOndokuPrivacy) footerOndokuPrivacy.textContent = t.footer.ondokuPrivacy;
     if (footerLinellaePrivacy) footerLinellaePrivacy.textContent = t.footer.linellaePrivacy;
+    if (footerRecallboxPrivacy) footerRecallboxPrivacy.textContent = t.footer.recallboxPrivacy;
 }
 
 // 初始化

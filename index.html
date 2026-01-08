@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Silens & OnDoku 音读 & Linellae - 智能工具助力学习与生活</title>
+    <title>Linellae 智能 - 智能工具助力学习与生活</title>
     <link rel="stylesheet" href="css/styles.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link rel="icon" href="images/iTunesArtwork@2x.png" type="image/png">
@@ -15,17 +15,19 @@
             <div class="logo">
                 <a href="#" class="logo-link">
                     <img src="images/iTunesArtwork@2x.png" alt="Linellae Logo" class="app-logo">
-                    <h1>Silens & OnDoku & Linellae</h1>
+                    <h1>Linellae 智能</h1>
                 </a>
             </div>
             <nav>
                 <ul>
+                    <li><a href="#recallbox" id="nav-recallbox">RecallBox</a></li>
                     <li><a href="#silens" id="nav-silens">Silens</a></li>
                     <li><a href="#ondoku" id="nav-ondoku">OnDoku 音读</a></li>
                     <li><a href="#linellae" id="nav-linellae">Linellae</a></li>
                     <li class="dropdown">
                         <a href="#" class="dropdown-toggle" id="nav-privacy">隐私政策 <i class="fas fa-chevron-down"></i></a>
                         <ul class="dropdown-menu">
+                            <li><a href="recallbox-privacy-policy.html" id="nav-recallbox-privacy">RecallBox 隐私政策</a></li>
                             <li><a href="silens-privacy-policy.html" id="nav-silens-privacy">Silens 隐私声明</a></li>
                             <li><a href="ondoku-privacy-policy.html" id="nav-ondoku-privacy">OnDoku 隐私政策</a></li>
                             <li><a href="privacy-policy.html" id="nav-linellae-privacy">Linellae 隐私政策</a></li>
@@ -55,16 +57,47 @@
                 <h1 id="hero-title">智能工具，助力学习与生活</h1>
                 <p id="hero-subtitle">精心打造的智能应用，让学习与信息管理更高效。</p>
                 <div class="hero-buttons">
-                    <a href="#silens" class="btn btn-primary" id="hero-silens-btn">了解 Silens</a>
+                    <a href="#recallbox" class="btn btn-primary" id="hero-recallbox-btn">了解 RecallBox</a>
+                    <a href="#silens" class="btn btn-secondary" id="hero-silens-btn">了解 Silens</a>
                     <a href="#ondoku" class="btn btn-secondary" id="hero-ondoku-btn">了解 OnDoku 音读</a>
                     <a href="#linellae" class="btn btn-secondary" id="hero-linellae-btn">了解 Linellae</a>
                 </div>
             </div>
             <div class="hero-image">
                 <div class="app-icons">
+                    <img src="images/recallbox.png" alt="RecallBox" class="app-icon">
                     <img src="images/silens.png" alt="Silens" class="app-icon">
                     <img src="images/ondoku.png" alt="OnDoku 音读" class="app-icon">
                     <img src="images/iTunesArtwork@2x.png" alt="Linellae" class="app-icon">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="recallbox" class="app-section recallbox-section">
+        <div class="container">
+            <div class="app-content">
+                <div class="app-info">
+                    <div class="app-header">
+                        <img src="images/recallbox.png" alt="RecallBox" class="app-logo-large">
+                        <div class="app-title">
+                            <h2 id="recallbox-title">RecallBox</h2>
+                            <p class="app-subtitle" id="recallbox-subtitle">智能截图管理与知识整理应用</p>
+                        </div>
+                    </div>
+                    <div class="app-description">
+                        <p id="recallbox-description">RecallBox 是一款智能截图管理与知识整理应用，自动扫描相册截图，支持 Shortcuts 导入或手动选择，按时间线排序浏览。通过 AI 分析生成结构化知识卡片，识别时间与日程线索自动创建待办提醒，支持全文搜索、标签分类、归档星标等整理方式，并提供剪切板监控功能，一键将重要内容转为知识卡片。</p>
+                        <ul class="feature-list" id="recallbox-features">
+                            <li><i class="fas fa-images"></i> <span>智能截图管理与时间线浏览</span></li>
+                            <li><i class="fas fa-brain"></i> <span>AI 自动分析生成知识卡片</span></li>
+                            <li><i class="fas fa-calendar-check"></i> <span>自动识别时间创建待办提醒</span></li>
+                            <li><i class="fas fa-search"></i> <span>全文搜索与标签分类管理</span></li>
+                            <li><i class="fas fa-clipboard"></i> <span>剪切板监控智能保存</span></li>
+                        </ul>
+                        <div class="coming-soon">
+                            <span class="coming-soon-badge" id="recallbox-coming-soon">即将上线</span>
+                        </div>
+                    </div>
                 </div>
             </div>
         </div>
@@ -157,7 +190,7 @@
     <footer>
         <div class="container">
             <div class="footer-bottom">
-                <p>&copy; 2025 Silens & OnDoku 音读 & Linellae. <span id="footer-rights">保留所有权利</span>. | <a href="silens-privacy-policy.html" id="footer-silens-privacy">Silens 隐私声明</a> | <a href="ondoku-privacy-policy.html" id="footer-ondoku-privacy">OnDoku 隐私政策</a> | <a href="privacy-policy.html" id="footer-linellae-privacy">Linellae 隐私政策</a> | <a href="mailto:sculuo96@gmail.com" id="footer-contact">联系我们</a></p>
+                <p>&copy; 2025 Linellae 智能. <span id="footer-rights">保留所有权利</span>. | <a href="recallbox-privacy-policy.html" id="footer-recallbox-privacy">RecallBox 隐私政策</a> | <a href="silens-privacy-policy.html" id="footer-silens-privacy">Silens 隐私声明</a> | <a href="ondoku-privacy-policy.html" id="footer-ondoku-privacy">OnDoku 隐私政策</a> | <a href="privacy-policy.html" id="footer-linellae-privacy">Linellae 隐私政策</a> | <a href="mailto:sculuo96@gmail.com" id="footer-contact">联系我们</a></p>
                 <div class="social-icons">
                     <a href="https://github.com/luome" aria-label="GitHub"><i class="fab fa-github"></i></a>
                     <a href="https://twitter.com/sculuo96" aria-label="Twitter/X"><i class="fab fa-x-twitter"></i></a>
