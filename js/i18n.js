@@ -4,7 +4,6 @@ const translations = {
         // 导航
         nav: {
             apps: "我们的应用",
-            silens: "Silens",
             ondoku: "OnDoku 音读",
             linellae: "Linellae",
             recallbox: "RecallBox",
@@ -14,7 +13,6 @@ const translations = {
         hero: {
             title: "智能工具，助力学习与生活",
             subtitle: "精心打造的智能应用，让学习与信息管理更高效。",
-            silensBtn: "了解 Silens",
             ondokuBtn: "了解 OnDoku 音读",
             linellaeBtn: "了解 Linellae",
             recallboxBtn: "了解 RecallBox"
@@ -22,21 +20,7 @@ const translations = {
         // 应用概览
         appsOverview: {
             title: "我们的应用",
-            subtitle: "四款精心打造的应用，满足您不同的需求"
-        },
-        // Silens
-        silens: {
-            title: "Silens",
-            subtitle: "AI驱动的智能体相册工具",
-            description: "一款AI驱动的智能体相册工具，可以智能地创建相册、与照片对话、分析照片。我们高度重视您的隐私，所有AI处理均在安全的环境中进行，您的照片数据不会被用于训练AI模型或分享给第三方。",
-            features: {
-                privacy: "智能创建相册",
-                ai: "与照片对话",
-                lock: "AI照片分析",
-                images: "隐私优先保护"
-            },
-            comingSoon: "即将上线",
-            privacyLink: "查看隐私声明"
+            subtitle: "三款精心打造的应用，满足您不同的需求"
         },
         // OnDoku
         ondoku: {
@@ -75,13 +59,11 @@ const translations = {
                 search: "全文搜索与标签分类管理",
                 clipboard: "剪切板监控智能保存"
             },
-            comingSoon: "即将上线"
         },
         // 页脚
         footer: {
             rights: "保留所有权利",
             contact: "联系我们",
-            silensPrivacy: "Silens 隐私声明",
             ondokuPrivacy: "OnDoku 隐私政策",
             linellaePrivacy: "Linellae 隐私政策",
             recallboxPrivacy: "RecallBox 隐私政策"
@@ -90,7 +72,6 @@ const translations = {
     en: {
         nav: {
             apps: "Our Apps",
-            silens: "Silens",
             ondoku: "OnDoku",
             linellae: "Linellae",
             recallbox: "RecallBox",
@@ -99,27 +80,13 @@ const translations = {
         hero: {
             title: "Smart Tools for Learning and Life",
             subtitle: "Carefully crafted intelligent applications to make learning and information management more efficient.",
-            silensBtn: "Learn about Silens",
             ondokuBtn: "Learn about OnDoku",
             linellaeBtn: "Learn about Linellae",
             recallboxBtn: "Learn about RecallBox"
         },
         appsOverview: {
             title: "Our Apps",
-            subtitle: "Four carefully crafted applications to meet your different needs"
-        },
-        silens: {
-            title: "Silens",
-            subtitle: "AI-powered intelligent photo album agent",
-            description: "An AI-powered intelligent photo album agent that can intelligently create albums, chat with photos, and analyze photos. We highly value your privacy. All AI processing is conducted in a secure environment, and your photo data will not be used to train AI models or shared with third parties.",
-            features: {
-                privacy: "Intelligent album creation",
-                ai: "Chat with photos",
-                lock: "AI photo analysis",
-                images: "Privacy-first protection"
-            },
-            comingSoon: "Coming Soon",
-            privacyLink: "View Privacy Statement"
+            subtitle: "Three carefully crafted applications to meet your different needs"
         },
         ondoku: {
             title: "OnDoku",
@@ -155,12 +122,10 @@ const translations = {
                 search: "Full-text search and tag classification management",
                 clipboard: "Clipboard monitoring for smart saving"
             },
-            comingSoon: "Coming Soon"
         },
         footer: {
             rights: "All rights reserved",
             contact: "Contact Us",
-            silensPrivacy: "Silens Privacy Statement",
             ondokuPrivacy: "OnDoku Privacy Policy",
             linellaePrivacy: "Linellae Privacy Policy",
             recallboxPrivacy: "RecallBox Privacy Policy"
@@ -169,7 +134,6 @@ const translations = {
     ja: {
         nav: {
             apps: "私たちのアプリ",
-            silens: "Silens",
             ondoku: "OnDoku 音読",
             linellae: "Linellae",
             recallbox: "RecallBox",
@@ -178,27 +142,13 @@ const translations = {
         hero: {
             title: "学習と生活をサポートするスマートツール",
             subtitle: "学習と情報管理をより効率的にする、慎重に作られたインテリジェントアプリケーション。",
-            silensBtn: "Silensについて",
             ondokuBtn: "OnDoku 音読について",
             linellaeBtn: "Linellaeについて",
             recallboxBtn: "RecallBoxについて"
         },
         appsOverview: {
             title: "私たちのアプリ",
-            subtitle: "あなたの異なるニーズを満たす4つの慎重に作られたアプリケーション"
-        },
-        silens: {
-            title: "Silens",
-            subtitle: "AI駆動のインテリジェントフォトアルバムエージェント",
-            description: "インテリジェントにアルバムを作成し、写真と対話し、写真を分析できるAI駆動のインテリジェントフォトアルバムエージェント。プライバシーを非常に重視しており、すべてのAI処理は安全な環境で行われ、写真データはAIモデルのトレーニングに使用されたり、第三者と共有されたりすることはありません。",
-            features: {
-                privacy: "インテリジェントなアルバム作成",
-                ai: "写真との対話",
-                lock: "AI写真分析",
-                images: "プライバシー優先の保護"
-            },
-            comingSoon: "近日公開",
-            privacyLink: "プライバシー声明を表示"
+            subtitle: "あなたの異なるニーズを満たす3つの慎重に作られたアプリケーション"
         },
         ondoku: {
             title: "OnDoku 音読",
@@ -234,12 +184,10 @@ const translations = {
                 search: "全文検索とタグ分類管理",
                 clipboard: "クリップボード監視によるスマート保存"
             },
-            comingSoon: "近日公開"
         },
         footer: {
             rights: "全著作権所有",
             contact: "お問い合わせ",
-            silensPrivacy: "Silens プライバシー声明",
             ondokuPrivacy: "OnDoku プライバシーポリシー",
             linellaePrivacy: "Linellae プライバシーポリシー",
             recallboxPrivacy: "RecallBox プライバシーポリシー"
@@ -269,7 +217,6 @@ function updatePageContent() {
     // 更新导航
     const navElements = {
         'nav-apps': t.nav.apps,
-        'nav-silens': t.nav.silens,
         'nav-ondoku': t.nav.ondoku,
         'nav-linellae': t.nav.linellae,
         'nav-recallbox': t.nav.recallbox,
@@ -291,11 +238,9 @@ function updatePageContent() {
     });
     
     // 更新下拉菜单中的链接
-    const navSilensPrivacy = document.getElementById('nav-silens-privacy');
     const navOndokuPrivacy = document.getElementById('nav-ondoku-privacy');
     const navLinellaePrivacy = document.getElementById('nav-linellae-privacy');
     const navRecallboxPrivacy = document.getElementById('nav-recallbox-privacy');
-    if (navSilensPrivacy) navSilensPrivacy.textContent = t.footer.silensPrivacy;
     if (navOndokuPrivacy) navOndokuPrivacy.textContent = t.footer.ondokuPrivacy;
     if (navLinellaePrivacy) navLinellaePrivacy.textContent = t.footer.linellaePrivacy;
     if (navRecallboxPrivacy) navRecallboxPrivacy.textContent = t.footer.recallboxPrivacy;
@@ -303,14 +248,12 @@ function updatePageContent() {
     // 更新 Hero 区域
     const heroTitle = document.getElementById('hero-title');
     const heroSubtitle = document.getElementById('hero-subtitle');
-    const silensBtn = document.getElementById('hero-silens-btn');
     const ondokuBtn = document.getElementById('hero-ondoku-btn');
     const linellaeBtn = document.getElementById('hero-linellae-btn');
     const recallboxBtn = document.getElementById('hero-recallbox-btn');
     
     if (heroTitle) heroTitle.textContent = t.hero.title;
     if (heroSubtitle) heroSubtitle.textContent = t.hero.subtitle;
-    if (silensBtn) silensBtn.textContent = t.hero.silensBtn;
     if (ondokuBtn) ondokuBtn.textContent = t.hero.ondokuBtn;
     if (linellaeBtn) linellaeBtn.textContent = t.hero.linellaeBtn;
     if (recallboxBtn) recallboxBtn.textContent = t.hero.recallboxBtn;
@@ -320,28 +263,6 @@ function updatePageContent() {
     const appsSubtitle = document.getElementById('apps-subtitle');
     if (appsTitle) appsTitle.textContent = t.appsOverview.title;
     if (appsSubtitle) appsSubtitle.textContent = t.appsOverview.subtitle;
-    
-    // 更新 Silens
-    const silensTitle = document.getElementById('silens-title');
-    const silensSubtitle = document.getElementById('silens-subtitle');
-    const silensDesc = document.getElementById('silens-description');
-    const silensPrivacy = document.getElementById('silens-privacy');
-    const silensComingSoon = document.getElementById('silens-coming-soon');
-    
-    if (silensTitle) silensTitle.textContent = t.silens.title;
-    if (silensSubtitle) silensSubtitle.textContent = t.silens.subtitle;
-    if (silensDesc) silensDesc.textContent = t.silens.description;
-    if (silensPrivacy) silensPrivacy.textContent = t.silens.privacyLink;
-    if (silensComingSoon) silensComingSoon.textContent = t.silens.comingSoon;
-    
-    // 更新 Silens 特性列表
-    const silensFeatures = document.querySelectorAll('#silens-features li');
-    if (silensFeatures.length >= 4) {
-        silensFeatures[0].querySelector('span').textContent = t.silens.features.privacy;
-        silensFeatures[1].querySelector('span').textContent = t.silens.features.ai;
-        silensFeatures[2].querySelector('span').textContent = t.silens.features.lock;
-        silensFeatures[3].querySelector('span').textContent = t.silens.features.images;
-    }
     
     // 更新 OnDoku
     const ondokuTitle = document.getElementById('ondoku-title');
@@ -385,12 +306,10 @@ function updatePageContent() {
     const recallboxTitle = document.getElementById('recallbox-title');
     const recallboxSubtitle = document.getElementById('recallbox-subtitle');
     const recallboxDesc = document.getElementById('recallbox-description');
-    const recallboxComingSoon = document.getElementById('recallbox-coming-soon');
     
     if (recallboxTitle) recallboxTitle.textContent = t.recallbox.title;
     if (recallboxSubtitle) recallboxSubtitle.textContent = t.recallbox.subtitle;
     if (recallboxDesc) recallboxDesc.textContent = t.recallbox.description;
-    if (recallboxComingSoon) recallboxComingSoon.textContent = t.recallbox.comingSoon;
     
     // 更新 RecallBox 特性列表
     const recallboxFeatures = document.querySelectorAll('#recallbox-features li');
@@ -405,14 +324,12 @@ function updatePageContent() {
     // 更新页脚
     const footerRights = document.getElementById('footer-rights');
     const footerContact = document.getElementById('footer-contact');
-    const footerSilensPrivacy = document.getElementById('footer-silens-privacy');
     const footerOndokuPrivacy = document.getElementById('footer-ondoku-privacy');
     const footerLinellaePrivacy = document.getElementById('footer-linellae-privacy');
     const footerRecallboxPrivacy = document.getElementById('footer-recallbox-privacy');
     
     if (footerRights) footerRights.textContent = t.footer.rights;
     if (footerContact) footerContact.textContent = t.footer.contact;
-    if (footerSilensPrivacy) footerSilensPrivacy.textContent = t.footer.silensPrivacy;
     if (footerOndokuPrivacy) footerOndokuPrivacy.textContent = t.footer.ondokuPrivacy;
     if (footerLinellaePrivacy) footerLinellaePrivacy.textContent = t.footer.linellaePrivacy;
     if (footerRecallboxPrivacy) footerRecallboxPrivacy.textContent = t.footer.recallboxPrivacy;
