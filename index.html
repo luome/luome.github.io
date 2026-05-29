@@ -3,13 +3,14 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Linellae 智能 - 智能工具助力学习与生活</title>
+    <title>Linellae 智能 - 信息整理与学习工具</title>
     <link rel="stylesheet" href="css/styles.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link rel="icon" href="images/iTunesArtwork@2x.png" type="image/png">
     <script src="js/i18n.js"></script>
 </head>
 <body>
+    <div class="scroll-progress" aria-hidden="true"></div>
     <header>
         <div class="container">
             <div class="logo">
@@ -18,14 +19,14 @@
                     <h1>Linellae 智能</h1>
                 </a>
             </div>
-            <nav>
+            <nav aria-label="Primary navigation">
                 <ul>
                     <li><a href="#recallbox" id="nav-recallbox">RecallBox</a></li>
                     <li><a href="#ondoku" id="nav-ondoku">OnDoku 音读</a></li>
                     <li><a href="#linellae" id="nav-linellae">Linellae</a></li>
                     <li class="dropdown">
-                        <a href="#" class="dropdown-toggle" id="nav-privacy">隐私政策 <i class="fas fa-chevron-down"></i></a>
-                        <ul class="dropdown-menu">
+                        <a href="#" class="dropdown-toggle" id="nav-privacy" aria-haspopup="true" aria-expanded="false">隐私政策 <i class="fas fa-chevron-down" aria-hidden="true"></i></a>
+                        <ul class="dropdown-menu" aria-label="Privacy policies">
                             <li><a href="recallbox-privacy-policy.html" id="nav-recallbox-privacy">RecallBox 隐私政策</a></li>
                             <li><a href="ondoku-privacy-policy.html" id="nav-ondoku-privacy">OnDoku 隐私政策</a></li>
                             <li><a href="privacy-policy.html" id="nav-linellae-privacy">Linellae 隐私政策</a></li>
@@ -33,14 +34,14 @@
                     </li>
                     <li class="language-selector">
                         <div class="lang-dropdown">
-                            <button class="lang-toggle">
+                            <button class="lang-toggle" type="button" aria-haspopup="true" aria-expanded="false" aria-label="切换语言">
                                 <span class="lang-current">中文</span>
-                                <i class="fas fa-chevron-down"></i>
+                                <i class="fas fa-chevron-down" aria-hidden="true"></i>
                             </button>
-                            <ul class="lang-menu">
-                                <li><button class="lang-btn active" data-lang="zh">中文</button></li>
-                                <li><button class="lang-btn" data-lang="en">English</button></li>
-                                <li><button class="lang-btn" data-lang="ja">日本語</button></li>
+                            <ul class="lang-menu" aria-label="Languages">
+                                <li><button class="lang-btn active" type="button" data-lang="zh">中文</button></li>
+                                <li><button class="lang-btn" type="button" data-lang="en">English</button></li>
+                                <li><button class="lang-btn" type="button" data-lang="ja">日本語</button></li>
                             </ul>
                         </div>
                     </li>
@@ -52,25 +53,57 @@
     <section class="hero">
         <div class="container">
             <div class="hero-content">
-                <h1 id="hero-title">智能工具，助力学习与生活</h1>
-                <p id="hero-subtitle">精心打造的智能应用，让学习与信息管理更高效。</p>
+                <p class="hero-eyebrow" id="hero-eyebrow">一个面向知识工作者的信息秩序系统</p>
+                <h1 id="hero-title">让散落的信息回到秩序。</h1>
+                <p id="hero-subtitle">截图、词汇、链接与线索，在三个产品中形成清晰秩序。</p>
                 <div class="hero-buttons">
-                    <a href="#recallbox" class="btn btn-primary" id="hero-recallbox-btn">了解 RecallBox</a>
-                    <a href="#ondoku" class="btn btn-secondary" id="hero-ondoku-btn">了解 OnDoku 音读</a>
-                    <a href="#linellae" class="btn btn-secondary" id="hero-linellae-btn">了解 Linellae</a>
+                    <a href="#workflow" class="btn btn-primary" id="hero-workflow-btn">查看三个产品</a>
+                    <a href="#recallbox" class="btn btn-secondary" id="hero-apps-btn">查看应用</a>
                 </div>
             </div>
-            <div class="hero-image">
+            <div class="hero-image" aria-label="Linellae 智能应用图标">
                 <div class="app-icons">
-                    <img src="images/recallbox.png" alt="RecallBox" class="app-icon">
-                    <img src="images/ondoku.png" alt="OnDoku 音读" class="app-icon">
-                    <img src="images/iTunesArtwork@2x.png" alt="Linellae" class="app-icon">
+                    <a href="#recallbox" class="app-icon-link" aria-label="查看 RecallBox">
+                        <img src="images/recallbox.png" alt="RecallBox" class="app-icon">
+                    </a>
+                    <a href="#ondoku" class="app-icon-link" aria-label="查看 OnDoku 音读">
+                        <img src="images/ondoku.png" alt="OnDoku 音读" class="app-icon">
+                    </a>
+                    <a href="#linellae" class="app-icon-link" aria-label="查看 Linellae">
+                        <img src="images/iTunesArtwork@2x.png" alt="Linellae" class="app-icon">
+                    </a>
                 </div>
             </div>
         </div>
     </section>
 
-    <section id="recallbox" class="app-section recallbox-section">
+    <section id="workflow" class="workflow-section" aria-labelledby="workflow-title">
+        <div class="container">
+            <div class="workflow-intro">
+                <p class="section-kicker" id="workflow-kicker">三个产品</p>
+                <h2 id="workflow-title">不同类型的信息，各自归位。</h2>
+            </div>
+            <div class="workflow-grid">
+                <article class="workflow-item workflow-capture">
+                    <span class="workflow-index" id="workflow-capture-label">RecallBox</span>
+                    <h3 id="workflow-capture-title">截图与临时线索</h3>
+                    <p id="workflow-capture-desc">遇到截图、剪贴板内容或待办线索时，把它们收进可检索的知识卡片。</p>
+                </article>
+                <article class="workflow-item workflow-learn">
+                    <span class="workflow-index" id="workflow-learn-label">OnDoku</span>
+                    <h3 id="workflow-learn-title">词汇与长期学习</h3>
+                    <p id="workflow-learn-desc">遇到需要反复记忆的读音和词汇时，把它们放进稳定的复习节奏。</p>
+                </article>
+                <article class="workflow-item workflow-understand">
+                    <span class="workflow-index" id="workflow-understand-label">Linellae</span>
+                    <h3 id="workflow-understand-title">网页链接与资讯</h3>
+                    <p id="workflow-understand-desc">遇到文章、书签或 Hacker News 信息流时，提炼重点和上下文，减少收藏后的遗忘。</p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <section id="recallbox" class="app-section recallbox-section" aria-labelledby="recallbox-title">
         <div class="container">
             <div class="app-content">
                 <div class="app-info">
@@ -78,28 +111,34 @@
                         <img src="images/recallbox.png" alt="RecallBox" class="app-logo-large">
                         <div class="app-title">
                             <h2 id="recallbox-title">RecallBox</h2>
-                            <p class="app-subtitle" id="recallbox-subtitle">智能截图管理与知识整理应用</p>
+                            <p class="app-subtitle" id="recallbox-subtitle">截图知识库与待办整理工具</p>
                         </div>
                     </div>
                     <div class="app-description">
-                        <p id="recallbox-description">RecallBox 是一款智能截图管理与知识整理应用，自动扫描相册截图，支持 Shortcuts 导入或手动选择，按时间线排序浏览。通过 AI 分析生成结构化知识卡片，识别时间与日程线索自动创建待办提醒，支持全文搜索、标签分类、归档星标等整理方式，并提供剪切板监控功能，一键将重要内容转为知识卡片。</p>
+                        <p id="recallbox-description">把截图、剪贴板和快捷指令导入集中成知识卡片，保留线索，也保留下一步行动。</p>
                         <ul class="feature-list" id="recallbox-features">
-                            <li><i class="fas fa-images"></i> <span>智能截图管理与时间线浏览</span></li>
-                            <li><i class="fas fa-brain"></i> <span>AI 自动分析生成知识卡片</span></li>
-                            <li><i class="fas fa-calendar-check"></i> <span>自动识别时间创建待办提醒</span></li>
-                            <li><i class="fas fa-search"></i> <span>全文搜索与标签分类管理</span></li>
-                            <li><i class="fas fa-clipboard"></i> <span>剪切板监控智能保存</span></li>
+                            <li><i class="fas fa-object-group" aria-hidden="true"></i> <span>收纳截图、剪贴板与快捷指令</span></li>
+                            <li><i class="fas fa-wand-magic-sparkles" aria-hidden="true"></i> <span>AI 提炼结构化知识卡片</span></li>
+                            <li><i class="fas fa-magnifying-glass" aria-hidden="true"></i> <span>搜索、标签与待办线索</span></li>
                         </ul>
                         <a href="https://apps.apple.com/us/app/recallbox/id6756808310?l=zh-Hans-CN" class="app-store-btn">
                             <img src="images/app-store-badge.svg" alt="在 App Store 下载 RecallBox">
                         </a>
                     </div>
                 </div>
+                <div class="app-visual" aria-hidden="true">
+                    <div class="app-visual-shell">
+                        <span class="visual-line"></span>
+                        <img src="images/recallbox.png" alt="" class="app-visual-icon">
+                        <span class="visual-dot dot-a"></span>
+                        <span class="visual-dot dot-b"></span>
+                    </div>
+                </div>
             </div>
         </div>
     </section>
 
-    <section id="ondoku" class="app-section ondoku-section">
+    <section id="ondoku" class="app-section ondoku-section" aria-labelledby="ondoku-title">
         <div class="container">
             <div class="app-content">
                 <div class="app-info">
@@ -107,27 +146,34 @@
                         <img src="images/ondoku.png" alt="OnDoku 音读" class="app-logo-large">
                         <div class="app-title">
                             <h2 id="ondoku-title">OnDoku 音读</h2>
-                            <p class="app-subtitle" id="ondoku-subtitle">专业的日语音读与词汇学习工具</p>
+                            <p class="app-subtitle" id="ondoku-subtitle">日语音读与词汇训练工具</p>
                         </div>
                     </div>
                     <div class="app-description">
-                        <p id="ondoku-description">专为中文学习者打造的日语音读与词汇学习工具。通过独特的中文拼音辅助，轻松掌握日语的吴音与汉音，结合系统化的词汇学习功能，全面提升发音、记忆与考试能力。</p>
+                        <p id="ondoku-description">用中文拼音辅助理解日语音读，把吴音、汉音和词汇复习放进稳定的练习节奏。</p>
                         <ul class="feature-list" id="ondoku-features">
-                            <li><i class="fas fa-language"></i> <span>中文拼音辅助学习</span></li>
-                            <li><i class="fas fa-volume-up"></i> <span>吴音与汉音发音练习</span></li>
-                            <li><i class="fas fa-graduation-cap"></i> <span>N1-N5考试备考</span></li>
-                            <li><i class="fas fa-book"></i> <span>系统化词汇学习</span></li>
+                            <li><i class="fas fa-language" aria-hidden="true"></i> <span>中文拼音辅助理解读音</span></li>
+                            <li><i class="fas fa-wave-square" aria-hidden="true"></i> <span>吴音、汉音对照</span></li>
+                            <li><i class="fas fa-graduation-cap" aria-hidden="true"></i> <span>N1-N5 词汇复习</span></li>
                         </ul>
                         <a href="https://apps.apple.com/cn/app/音读/id6748649854" class="app-store-btn">
                             <img src="images/app-store-badge.svg" alt="Download OnDoku 音读 on the App Store">
                         </a>
                     </div>
                 </div>
+                <div class="app-visual" aria-hidden="true">
+                    <div class="app-visual-shell">
+                        <span class="visual-line"></span>
+                        <img src="images/ondoku.png" alt="" class="app-visual-icon">
+                        <span class="visual-dot dot-a"></span>
+                        <span class="visual-dot dot-b"></span>
+                    </div>
+                </div>
             </div>
         </div>
     </section>
 
-    <section id="linellae" class="app-section linellae-section">
+    <section id="linellae" class="app-section linellae-section" aria-labelledby="linellae-title">
         <div class="container">
             <div class="app-content">
                 <div class="app-info">
@@ -135,23 +181,37 @@
                         <img src="images/iTunesArtwork@2x.png" alt="Linellae" class="app-logo-large">
                         <div class="app-title">
                             <h2 id="linellae-title">Linellae</h2>
-                            <p class="app-subtitle" id="linellae-subtitle">AI驱动的书签与资讯管理工具</p>
+                            <p class="app-subtitle" id="linellae-subtitle">AI 书签与资讯理解工具</p>
                         </div>
                     </div>
                     <div class="app-description">
-                        <p id="linellae-description">用AI超能力改变您的书签体验。将链接转化为知识，用AI驱动的洞察探索Hacker News——让您的所有信息都得到智能增强。</p>
+                        <p id="linellae-description">把链接、书签和 Hacker News 信息流转化为可回顾的线索，减少收藏后的遗忘。</p>
                         <ul class="feature-list" id="linellae-features">
-                            <li><i class="fas fa-brain"></i> <span>AI智能分析和总结</span></li>
-                            <li><i class="fas fa-bookmark"></i> <span>智能书签管理</span></li>
-                            <li><i class="fas fa-newspaper"></i> <span>Hacker News深度洞察</span></li>
-                            <li><i class="fas fa-search"></i> <span>强大的搜索功能</span></li>
+                            <li><i class="fas fa-align-left" aria-hidden="true"></i> <span>链接内容 AI 摘要</span></li>
+                            <li><i class="fas fa-bookmark" aria-hidden="true"></i> <span>书签与资讯线索整理</span></li>
+                            <li><i class="fas fa-chart-line" aria-hidden="true"></i> <span>Hacker News 趋势回看</span></li>
                         </ul>
                         <a href="https://apps.apple.com/us/app/linellae/id6743321394" class="app-store-btn">
                             <img src="images/app-store-badge.svg" alt="Download Linellae on the App Store">
                         </a>
                     </div>
                 </div>
+                <div class="app-visual" aria-hidden="true">
+                    <div class="app-visual-shell">
+                        <span class="visual-line"></span>
+                        <img src="images/iTunesArtwork@2x.png" alt="" class="app-visual-icon">
+                        <span class="visual-dot dot-a"></span>
+                        <span class="visual-dot dot-b"></span>
+                    </div>
+                </div>
             </div>
+        </div>
+    </section>
+
+    <section class="philosophy-section" aria-labelledby="philosophy-title">
+        <div class="container">
+            <p class="section-kicker" id="philosophy-kicker">统一的工作方式</p>
+            <h2 id="philosophy-title">安静捕捉，深入理解，需要时回到知识。</h2>
         </div>
     </section>
 
@@ -169,4 +229,4 @@
 
     <script src="js/main.js"></script>
 </body>
-</html> 
+</html>

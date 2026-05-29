@@ -1,6 +1,7 @@
 // 多语言数据
 const translations = {
     zh: {
+        pageTitle: "Linellae 智能 - 信息整理与学习工具",
         // 导航
         nav: {
             apps: "我们的应用",
@@ -11,53 +12,66 @@ const translations = {
         },
         // Hero 区域
         hero: {
-            title: "智能工具，助力学习与生活",
-            subtitle: "精心打造的智能应用，让学习与信息管理更高效。",
-            ondokuBtn: "了解 OnDoku 音读",
-            linellaeBtn: "了解 Linellae",
-            recallboxBtn: "了解 RecallBox"
+            eyebrow: "一个面向知识工作者的信息秩序系统",
+            title: "让散落的信息回到秩序。",
+            subtitle: "截图、词汇、链接与线索，在三个产品中形成清晰秩序。",
+            workflowBtn: "查看三个产品",
+            appsBtn: "查看应用"
         },
         // 应用概览
         appsOverview: {
             title: "我们的应用",
-            subtitle: "三款精心打造的应用，满足您不同的需求"
+            subtitle: "三款围绕日常知识工作的独立应用"
+        },
+        workflow: {
+            kicker: "三个产品",
+            title: "不同类型的信息，各自归位。",
+            captureLabel: "RecallBox",
+            captureTitle: "截图与临时线索",
+            captureDesc: "遇到截图、剪贴板内容或待办线索时，把它们收进可检索的知识卡片。",
+            understandLabel: "Linellae",
+            understandTitle: "网页链接与资讯",
+            understandDesc: "遇到文章、书签或 Hacker News 信息流时，提炼重点和上下文，减少收藏后的遗忘。",
+            learnLabel: "OnDoku",
+            learnTitle: "词汇与长期学习",
+            learnDesc: "遇到需要反复记忆的读音和词汇时，把它们放进稳定的复习节奏。"
+        },
+        philosophy: {
+            kicker: "统一的工作方式",
+            title: "安静捕捉，深入理解，需要时回到知识。"
         },
         // OnDoku
         ondoku: {
             title: "OnDoku 音读",
-            subtitle: "专业的日语音读与词汇学习工具",
-            description: "专为中文学习者打造的日语音读与词汇学习工具。通过独特的中文拼音辅助，轻松掌握日语的吴音与汉音，结合系统化的词汇学习功能，全面提升发音、记忆与考试能力。",
+            subtitle: "日语音读与词汇训练工具",
+            description: "用中文拼音辅助理解日语音读，把吴音、汉音和词汇复习放进稳定的练习节奏。",
             features: {
-                language: "中文拼音辅助学习",
-                volume: "吴音与汉音发音练习",
-                graduation: "N1-N5考试备考",
-                book: "系统化词汇学习"
+                language: "中文拼音辅助理解读音",
+                volume: "吴音、汉音对照",
+                graduation: "N1-N5 词汇复习"
             },
             privacyLink: "查看隐私政策"
         },
         // Linellae
         linellae: {
             title: "Linellae",
-            subtitle: "AI驱动的书签与资讯管理工具",
-            description: "用AI超能力改变您的书签体验。将链接转化为知识，用AI驱动的洞察探索Hacker News——让您的所有信息都得到智能增强。",
+            subtitle: "AI 书签与资讯理解工具",
+            description: "把链接、书签和 Hacker News 信息流转化为可回顾的线索，减少收藏后的遗忘。",
             features: {
-                brain: "AI智能分析和总结",
-                bookmark: "智能书签管理",
-                newspaper: "Hacker News深度洞察",
-                search: "强大的搜索功能"
+                brain: "链接内容 AI 摘要",
+                bookmark: "书签与资讯线索整理",
+                newspaper: "Hacker News 趋势回看"
             }
         },
         // RecallBox
         recallbox: {
             title: "RecallBox",
-            subtitle: "智能截图管理与知识整理应用",
-            description: "RecallBox 是一款智能截图管理与知识整理应用，自动扫描相册截图，支持 Shortcuts 导入或手动选择，按时间线排序浏览。通过 AI 分析生成结构化知识卡片，识别时间与日程线索自动创建待办提醒，支持全文搜索、标签分类、归档星标等整理方式，并提供剪切板监控功能，一键将重要内容转为知识卡片。",
+            subtitle: "截图知识库与待办整理工具",
+            description: "把截图、剪贴板和快捷指令导入集中成知识卡片，保留线索，也保留下一步行动。",
             features: {
-                images: "智能截图管理与时间线浏览",
-                brain: "AI 自动分析生成知识卡片",
-                calendar: "自动识别时间创建待办提醒",
-                search: "全文搜索与标签分类管理",
-                clipboard: "剪切板监控智能保存"
+                images: "收纳截图、剪贴板与快捷指令",
+                brain: "AI 提炼结构化知识卡片",
+                calendar: "搜索、标签与待办线索"
             },
         },
         // 页脚
@@ -70,6 +84,7 @@ const translations = {
         }
     },
     en: {
+        pageTitle: "Linellae Intelligence - Tools for Information and Learning",
         nav: {
             apps: "Our Apps",
             ondoku: "OnDoku",
@@ -78,49 +93,62 @@ const translations = {
             privacy: "Privacy Policy"
         },
         hero: {
-            title: "Smart Tools for Learning and Life",
-            subtitle: "Carefully crafted intelligent applications to make learning and information management more efficient.",
-            ondokuBtn: "Learn about OnDoku",
-            linellaeBtn: "Learn about Linellae",
-            recallboxBtn: "Learn about RecallBox"
+            eyebrow: "An information order system for knowledge workers",
+            title: "Bring scattered information back into order.",
+            subtitle: "Screenshots, vocabulary, links, and signals become clearer across three focused products.",
+            workflowBtn: "View three products",
+            appsBtn: "View apps"
         },
         appsOverview: {
             title: "Our Apps",
-            subtitle: "Three carefully crafted applications to meet your different needs"
+            subtitle: "Three focused apps for everyday knowledge work"
+        },
+        workflow: {
+            kicker: "Three products",
+            title: "Different information lands where it belongs.",
+            captureLabel: "RecallBox",
+            captureTitle: "Screenshots and temporary cues",
+            captureDesc: "When you meet screenshots, clipboard content, or task cues, turn them into searchable knowledge cards.",
+            understandLabel: "Linellae",
+            understandTitle: "Links and information streams",
+            understandDesc: "When you save articles, bookmarks, or Hacker News signals, extract the key points and context before they become clutter.",
+            learnLabel: "OnDoku",
+            learnTitle: "Vocabulary and long-term learning",
+            learnDesc: "When a reading or word needs repetition, place it into a steady review rhythm."
+        },
+        philosophy: {
+            kicker: "A shared way of working",
+            title: "Capture quietly. Understand deeply. Return when needed."
         },
         ondoku: {
             title: "OnDoku",
-            subtitle: "Professional Japanese pronunciation and vocabulary learning tool",
-            description: "A Japanese pronunciation and vocabulary learning tool designed for Chinese learners. Through unique Chinese pinyin assistance, easily master Japanese Go-on and Kan-on pronunciations, combined with systematic vocabulary learning features to comprehensively improve pronunciation, memory, and exam capabilities.",
+            subtitle: "Japanese on-yomi and vocabulary training",
+            description: "OnDoku uses pinyin-assisted study to make Japanese on-yomi readings easier to understand, then turns Go-on, Kan-on, and vocabulary review into a steady routine.",
             features: {
-                language: "Chinese pinyin-assisted learning",
-                volume: "Go-on and Kan-on pronunciation practice",
-                graduation: "N1-N5 exam preparation",
-                book: "Systematic vocabulary learning"
+                language: "Pinyin-assisted reading cues",
+                volume: "Go-on and Kan-on comparison",
+                graduation: "N1-N5 vocabulary review"
             },
             privacyLink: "View Privacy Policy"
         },
         linellae: {
             title: "Linellae",
-            subtitle: "AI-powered bookmark and information management tool",
-            description: "Transform your bookmark experience with AI superpowers. Turn links into knowledge, explore Hacker News with AI-driven insights—make all your information intelligently enhanced.",
+            subtitle: "AI bookmarks and information understanding",
+            description: "Linellae turns links, bookmarks, and Hacker News streams into signals you can revisit, reducing the chance that saved information is forgotten.",
             features: {
-                brain: "AI intelligent analysis and summarization",
-                bookmark: "Smart bookmark management",
-                newspaper: "Hacker News deep insights",
-                search: "Powerful search functionality"
+                brain: "AI summaries for links",
+                bookmark: "Bookmark and feed signals",
+                newspaper: "Hacker News trend recall"
             }
         },
         recallbox: {
             title: "RecallBox",
-            subtitle: "Smart Screenshot Management and Knowledge Organization App",
-            description: "RecallBox is an intelligent screenshot management and knowledge organization app that automatically scans screenshots in your photo library, supports importing via Shortcuts or manual selection, and organizes screenshots chronologically in a timeline. Through AI analysis, it generates structured knowledge cards, identifies times and schedule cues to automatically create todos and reminders, supports full-text search, tag classification, archiving and starring, plus clipboard monitoring that converts important content into knowledge cards with one tap.",
+            subtitle: "Screenshot knowledge base and task organizer",
+            description: "RecallBox turns screenshots, clipboard content, and Shortcuts imports into knowledge cards, preserving both context and next actions.",
             features: {
-                images: "Smart screenshot management and timeline browsing",
-                brain: "AI automatic analysis to generate knowledge cards",
-                calendar: "Auto-identify times to create todo reminders",
-                search: "Full-text search and tag classification management",
-                clipboard: "Clipboard monitoring for smart saving"
+                images: "Screenshots, clipboard, and Shortcuts",
+                brain: "Structured AI knowledge cards",
+                calendar: "Search, tags, and task cues"
             },
         },
         footer: {
@@ -132,6 +160,7 @@ const translations = {
         }
     },
     ja: {
+        pageTitle: "Linellae Intelligence - 情報整理と学習のためのツール",
         nav: {
             apps: "私たちのアプリ",
             ondoku: "OnDoku 音読",
@@ -140,49 +169,62 @@ const translations = {
             privacy: "プライバシーポリシー"
         },
         hero: {
-            title: "学習と生活をサポートするスマートツール",
-            subtitle: "学習と情報管理をより効率的にする、慎重に作られたインテリジェントアプリケーション。",
-            ondokuBtn: "OnDoku 音読について",
-            linellaeBtn: "Linellaeについて",
-            recallboxBtn: "RecallBoxについて"
+            eyebrow: "知識労働者のための情報整理システム",
+            title: "散らばった情報を、秩序ある形へ。",
+            subtitle: "スクリーンショット、語彙、リンク、手がかりを、3つのプロダクトで整理された形へ。",
+            workflowBtn: "3つのプロダクトを見る",
+            appsBtn: "アプリを見る"
         },
         appsOverview: {
             title: "私たちのアプリ",
-            subtitle: "あなたの異なるニーズを満たす3つの慎重に作られたアプリケーション"
+            subtitle: "日々の知識作業を支える3つのアプリ"
+        },
+        workflow: {
+            kicker: "3つのプロダクト",
+            title: "情報の種類ごとに、置き場所を分ける。",
+            captureLabel: "RecallBox",
+            captureTitle: "スクリーンショットと一時的な手がかり",
+            captureDesc: "スクリーンショット、クリップボード内容、タスクの手がかりを、検索できる知識カードに整理します。",
+            understandLabel: "Linellae",
+            understandTitle: "リンクと情報流",
+            understandDesc: "記事、ブックマーク、Hacker News の情報を保存するとき、要点と文脈を抽出して埋もれにくくします。",
+            learnLabel: "OnDoku",
+            learnTitle: "語彙と長期学習",
+            learnDesc: "繰り返し覚えたい読みや語彙を、安定した復習リズムに置きます。"
+        },
+        philosophy: {
+            kicker: "共通する使い方",
+            title: "静かに集め、深く理解し、必要なときに知識へ戻る。"
         },
         ondoku: {
             title: "OnDoku 音読",
-            subtitle: "プロフェッショナルな日本語音読と語彙学習ツール",
-            description: "中国語学習者向けに設計された日本語音読と語彙学習ツール。独特な中国語ピンイン補助により、日本語の呉音と漢音を簡単に習得し、体系的な語彙学習機能と組み合わせて、発音、記憶、試験能力を総合的に向上させます。",
+            subtitle: "日本語音読と語彙のトレーニング",
+            description: "中国語ピンインで日本語音読の理解を助け、呉音、漢音、語彙復習を安定した練習の流れにします。",
             features: {
-                language: "中国語ピンイン補助学習",
-                volume: "呉音と漢音の発音練習",
-                graduation: "N1-N5試験対策",
-                book: "体系的な語彙学習"
+                language: "ピンイン補助で読みを理解",
+                volume: "呉音・漢音の比較",
+                graduation: "N1-N5語彙の復習"
             },
             privacyLink: "プライバシーポリシーを表示"
         },
         linellae: {
             title: "Linellae",
-            subtitle: "AI駆動のブックマークと情報管理ツール",
-            description: "AIの超能力でブックマーク体験を変革。リンクを知識に変換し、AI駆動の洞察でHacker Newsを探索—すべての情報をインテリジェントに強化します。",
+            subtitle: "AIブックマークと情報理解ツール",
+            description: "リンク、ブックマーク、Hacker News の情報流を後から見返せる手がかりに変え、保存した情報の埋もれを減らします。",
             features: {
-                brain: "AIインテリジェント分析と要約",
-                bookmark: "スマートブックマーク管理",
-                newspaper: "Hacker Newsの深い洞察",
-                search: "強力な検索機能"
+                brain: "リンク内容のAI要約",
+                bookmark: "ブックマークと情報流を整理",
+                newspaper: "Hacker Newsの傾向を見返し"
             }
         },
         recallbox: {
             title: "RecallBox",
-            subtitle: "スマートスクリーンショット管理と知識整理アプリ",
-            description: "RecallBoxは、フォトライブラリ内のスクリーンショットを自動的にスキャンし、Shortcuts経由でのインポートや手動選択をサポートし、時系列で整理して閲覧できるインテリジェントなスクリーンショット管理と知識整理アプリです。AI分析で構造化された知識カードを生成し、時間とスケジュールの手がかりを識別して自動的にToDoとリマインダーを作成。全文検索、タグ分類、アーカイブ、スター機能をサポートし、クリップボード監視により重要なコンテンツをワンタップで知識カードに変換します。",
+            subtitle: "スクリーンショット知識ベースとタスク整理",
+            description: "スクリーンショット、クリップボード、Shortcuts 経由の取り込みを知識カードにまとめ、文脈と次の行動を残します。",
             features: {
-                images: "スマートスクリーンショット管理とタイムライン閲覧",
-                brain: "AI自動分析による知識カード生成",
-                calendar: "時間を自動識別してToDoリマインダーを作成",
-                search: "全文検索とタグ分類管理",
-                clipboard: "クリップボード監視によるスマート保存"
+                images: "スクリーンショット、クリップボード、Shortcuts",
+                brain: "AIによる構造化知識カード",
+                calendar: "検索、タグ、タスクの手がかり"
             },
         },
         footer: {
@@ -213,6 +255,8 @@ function updatePageContent() {
     const t = translations[lang];
     
     if (!t) return;
+
+    document.title = t.pageTitle;
     
     // 更新导航
     const navElements = {
@@ -247,22 +291,47 @@ function updatePageContent() {
     
     // 更新 Hero 区域
     const heroTitle = document.getElementById('hero-title');
+    const heroEyebrow = document.getElementById('hero-eyebrow');
     const heroSubtitle = document.getElementById('hero-subtitle');
-    const ondokuBtn = document.getElementById('hero-ondoku-btn');
-    const linellaeBtn = document.getElementById('hero-linellae-btn');
-    const recallboxBtn = document.getElementById('hero-recallbox-btn');
+    const workflowBtn = document.getElementById('hero-workflow-btn');
+    const appsBtn = document.getElementById('hero-apps-btn');
     
+    if (heroEyebrow) heroEyebrow.textContent = t.hero.eyebrow;
     if (heroTitle) heroTitle.textContent = t.hero.title;
     if (heroSubtitle) heroSubtitle.textContent = t.hero.subtitle;
-    if (ondokuBtn) ondokuBtn.textContent = t.hero.ondokuBtn;
-    if (linellaeBtn) linellaeBtn.textContent = t.hero.linellaeBtn;
-    if (recallboxBtn) recallboxBtn.textContent = t.hero.recallboxBtn;
+    if (workflowBtn) workflowBtn.textContent = t.hero.workflowBtn;
+    if (appsBtn) appsBtn.textContent = t.hero.appsBtn;
     
     // 更新应用概览
     const appsTitle = document.getElementById('apps-title');
     const appsSubtitle = document.getElementById('apps-subtitle');
     if (appsTitle) appsTitle.textContent = t.appsOverview.title;
     if (appsSubtitle) appsSubtitle.textContent = t.appsOverview.subtitle;
+
+    // 更新 Workflow 区域
+    const workflowElements = {
+        'workflow-kicker': t.workflow.kicker,
+        'workflow-title': t.workflow.title,
+        'workflow-capture-label': t.workflow.captureLabel,
+        'workflow-capture-title': t.workflow.captureTitle,
+        'workflow-capture-desc': t.workflow.captureDesc,
+        'workflow-understand-label': t.workflow.understandLabel,
+        'workflow-understand-title': t.workflow.understandTitle,
+        'workflow-understand-desc': t.workflow.understandDesc,
+        'workflow-learn-label': t.workflow.learnLabel,
+        'workflow-learn-title': t.workflow.learnTitle,
+        'workflow-learn-desc': t.workflow.learnDesc
+    };
+
+    Object.keys(workflowElements).forEach(key => {
+        const element = document.getElementById(key);
+        if (element) element.textContent = workflowElements[key];
+    });
+
+    const philosophyKicker = document.getElementById('philosophy-kicker');
+    const philosophyTitle = document.getElementById('philosophy-title');
+    if (philosophyKicker) philosophyKicker.textContent = t.philosophy.kicker;
+    if (philosophyTitle) philosophyTitle.textContent = t.philosophy.title;
     
     // 更新 OnDoku
     const ondokuTitle = document.getElementById('ondoku-title');
@@ -277,11 +346,10 @@ function updatePageContent() {
     
     // 更新 OnDoku 特性列表
     const ondokuFeatures = document.querySelectorAll('#ondoku-features li');
-    if (ondokuFeatures.length >= 4) {
+    if (ondokuFeatures.length >= 3) {
         ondokuFeatures[0].querySelector('span').textContent = t.ondoku.features.language;
         ondokuFeatures[1].querySelector('span').textContent = t.ondoku.features.volume;
         ondokuFeatures[2].querySelector('span').textContent = t.ondoku.features.graduation;
-        ondokuFeatures[3].querySelector('span').textContent = t.ondoku.features.book;
     }
     
     // 更新 Linellae
@@ -295,11 +363,10 @@ function updatePageContent() {
     
     // 更新 Linellae 特性列表
     const linellaeFeatures = document.querySelectorAll('#linellae-features li');
-    if (linellaeFeatures.length >= 4) {
+    if (linellaeFeatures.length >= 3) {
         linellaeFeatures[0].querySelector('span').textContent = t.linellae.features.brain;
         linellaeFeatures[1].querySelector('span').textContent = t.linellae.features.bookmark;
         linellaeFeatures[2].querySelector('span').textContent = t.linellae.features.newspaper;
-        linellaeFeatures[3].querySelector('span').textContent = t.linellae.features.search;
     }
     
     // 更新 RecallBox
@@ -313,12 +380,10 @@ function updatePageContent() {
     
     // 更新 RecallBox 特性列表
     const recallboxFeatures = document.querySelectorAll('#recallbox-features li');
-    if (recallboxFeatures.length >= 5) {
+    if (recallboxFeatures.length >= 3) {
         recallboxFeatures[0].querySelector('span').textContent = t.recallbox.features.images;
         recallboxFeatures[1].querySelector('span').textContent = t.recallbox.features.brain;
         recallboxFeatures[2].querySelector('span').textContent = t.recallbox.features.calendar;
-        recallboxFeatures[3].querySelector('span').textContent = t.recallbox.features.search;
-        recallboxFeatures[4].querySelector('span').textContent = t.recallbox.features.clipboard;
     }
     
     // 更新页脚
@@ -372,4 +437,3 @@ document.addEventListener('DOMContentLoaded', function() {
         langCurrent.textContent = langNames[lang] || '中文';
     }
 });
-
