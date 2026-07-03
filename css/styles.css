@@ -2904,6 +2904,10 @@ nav a.is-active {
         animation: none !important;
     }
 
+    .featured-badge__dot {
+        animation: none !important;
+    }
+
     .app-icons,
     .app-icons .app-icon,
     .app-visual-shell,
@@ -3704,5 +3708,813 @@ nav a.is-active {
 
     .app-section .feature-list li:hover i {
         transform: translateY(-1px);
+    }
+}
+
+/* Aeterna skill section */
+.skill-section {
+    position: relative;
+    z-index: 1;
+    padding: 112px 0 104px;
+    overflow: hidden;
+    background:
+        linear-gradient(180deg, rgba(251, 250, 247, 0), rgba(238, 245, 243, 0.78)),
+        #f6f8f3;
+    border-top: 1px solid var(--line-color);
+    border-bottom: 1px solid var(--line-color);
+}
+
+.skill-section--featured {
+    --aeterna-primary: #3f7a65;
+    --aeterna-secondary: #91b5a4;
+    --aeterna-wash: #f2f6f1;
+    min-height: clamp(540px, 72vh, 720px);
+    padding-top: clamp(72px, 8vh, 104px);
+    padding-bottom: clamp(56px, 6vh, 88px);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    background-color: var(--surface);
+    background-image: linear-gradient(90deg, rgba(63, 122, 101, 0.055), transparent 42%);
+}
+
+.featured-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    min-height: 30px;
+    padding: 6px 14px;
+    border-radius: 999px;
+    background: rgba(63, 122, 101, 0.12);
+    color: var(--aeterna-primary);
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    box-shadow:
+        0 0 0 4px rgba(63, 122, 101, 0.06),
+        0 8px 22px rgba(63, 122, 101, 0.1);
+}
+
+.featured-badge__dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: var(--aeterna-primary);
+    box-shadow: 0 0 0 0 rgba(63, 122, 101, 0.6);
+    animation: featuredBadgePulse 2.2s ease-in-out infinite;
+}
+
+@keyframes featuredBadgePulse {
+    0%,
+    100% {
+        box-shadow: 0 0 0 0 rgba(63, 122, 101, 0.5);
+    }
+    50% {
+        box-shadow: 0 0 0 6px rgba(63, 122, 101, 0);
+    }
+}
+
+.skill-kicker-row {
+    flex-wrap: wrap;
+}
+
+.skill-section--featured .skill-kicker-row .section-kicker {
+    color: var(--aeterna-primary);
+}
+
+.skill-section--featured .skill-points {
+    margin-top: clamp(36px, 5vh, 56px);
+}
+
+.skill-section--featured .skill-copy h2 {
+    font-size: clamp(2rem, 4.6vw, 3.4rem);
+    line-height: 1.08;
+    margin-bottom: 22px;
+}
+
+.skill-section--featured .skill-copy > p {
+    font-size: 1.02rem;
+    line-height: 1.72;
+    margin-bottom: 26px;
+}
+
+.skill-section::before {
+    content: "";
+    position: absolute;
+    right: max(28px, calc((100vw - 1160px) / 2));
+    top: 72px;
+    width: min(34vw, 420px);
+    height: 1px;
+    background: linear-gradient(90deg, transparent, rgba(63, 122, 101, 0.34), transparent);
+}
+
+.skill-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1.1fr) minmax(320px, 0.9fr);
+    gap: clamp(48px, 8vw, 104px);
+    align-items: end;
+}
+
+.skill-kicker-row {
+    display: inline-flex;
+    align-items: center;
+    gap: 14px;
+    margin-bottom: 24px;
+}
+
+.skill-kicker-row .section-kicker {
+    margin: 0;
+    color: #316e68;
+}
+
+.skill-icon {
+    width: 42px;
+    height: 42px;
+    border-radius: 12px;
+    box-shadow:
+        0 14px 28px rgba(63, 122, 101, 0.14),
+        0 1px 0 rgba(255, 255, 255, 0.78) inset;
+}
+
+.skill-copy h2 {
+    max-width: 13ch;
+    margin-bottom: 28px;
+    color: var(--dark-color);
+    font-size: clamp(2.45rem, 6vw, 5rem);
+    line-height: 1.04;
+}
+
+.skill-copy > p {
+    max-width: 58ch;
+    margin: 0 0 34px;
+    color: #43505b;
+    font-size: 1.1rem;
+    line-height: 1.78;
+}
+
+.skill-actions {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.skill-install {
+    position: relative;
+    padding: 20px;
+    border: 1px solid rgba(49, 110, 104, 0.17);
+    border-radius: 8px;
+    background:
+        linear-gradient(135deg, rgba(251, 250, 247, 0.86), rgba(239, 245, 241, 0.78)),
+        rgba(251, 250, 247, 0.72);
+    box-shadow:
+        0 24px 60px rgba(49, 110, 104, 0.1),
+        0 1px 0 rgba(255, 255, 255, 0.78) inset;
+}
+
+.skill-install::before {
+    content: "";
+    position: absolute;
+    inset: -26px 34px auto auto;
+    width: 104px;
+    height: 104px;
+    border-radius: 999px;
+    background: rgba(67, 183, 167, 0.12);
+    filter: blur(28px);
+    pointer-events: none;
+}
+
+.skill-install-header {
+    display: flex;
+    justify-content: space-between;
+    gap: 16px;
+    margin-bottom: 18px;
+    color: #607068;
+    font-size: 0.78rem;
+    font-weight: 650;
+}
+
+.skill-install code {
+    display: block;
+    padding: 18px 0 2px;
+    border-top: 1px solid rgba(49, 110, 104, 0.14);
+    color: #1d2a31;
+    font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace;
+    font-size: 0.94rem;
+    line-height: 1.7;
+    white-space: normal;
+    word-break: break-word;
+}
+
+.skill-points {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: clamp(24px, 5vw, 64px);
+    margin-top: 64px;
+}
+
+.skill-points article {
+    position: relative;
+    padding-top: 24px;
+    border-top: 1px solid rgba(33, 44, 56, 0.14);
+}
+
+.skill-points article::before {
+    content: "";
+    position: absolute;
+    top: -1px;
+    left: 0;
+    width: 68px;
+    height: 1px;
+    background: #43b7a7;
+}
+
+.skill-points span {
+    display: inline-flex;
+    margin-bottom: 20px;
+    color: #607068;
+    font-size: 0.78rem;
+    font-weight: 680;
+}
+
+.skill-points h3 {
+    margin-bottom: 12px;
+    color: var(--dark-color);
+    font-size: 1.32rem;
+    line-height: 1.18;
+}
+
+.skill-points p {
+    max-width: 31ch;
+    margin: 0;
+    color: #4d5a58;
+    font-size: 0.98rem;
+    line-height: 1.72;
+}
+
+.js-ready .skill-section .skill-copy,
+.js-ready .skill-section .skill-install,
+.js-ready .skill-section .skill-points article {
+    opacity: 0;
+    transform: translateY(18px);
+    transition:
+        opacity 620ms cubic-bezier(0.22, 1, 0.36, 1),
+        transform 620ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.js-ready .skill-section.is-visible .skill-copy,
+.js-ready .skill-section.is-visible .skill-install,
+.js-ready .skill-section.is-visible .skill-points article {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.js-ready .skill-section.is-visible .skill-install {
+    transition-delay: 100ms;
+}
+
+.js-ready .skill-section.is-visible .skill-points article:nth-child(1) {
+    transition-delay: 150ms;
+}
+
+.js-ready .skill-section.is-visible .skill-points article:nth-child(2) {
+    transition-delay: 210ms;
+}
+
+.js-ready .skill-section.is-visible .skill-points article:nth-child(3) {
+    transition-delay: 270ms;
+}
+
+@media (max-width: 992px) {
+    .skill-layout {
+        grid-template-columns: 1fr;
+        align-items: start;
+    }
+
+    .skill-section--featured {
+        min-height: 0;
+    }
+
+    .skill-install {
+        max-width: 620px;
+    }
+
+    .skill-points {
+        grid-template-columns: 1fr;
+        gap: 34px;
+    }
+
+    .skill-points p {
+        max-width: 58ch;
+    }
+}
+
+@media (max-width: 768px) {
+    .skill-section {
+        padding: 76px 0;
+    }
+
+    .skill-copy h2 {
+        font-size: 2.5rem;
+    }
+
+    .skill-copy > p {
+        font-size: 1rem;
+    }
+
+    .skill-actions .btn {
+        width: 100%;
+        justify-content: center;
+        text-align: center;
+    }
+}
+
+/* Transition CTA between Aeterna and Hero */
+.transition-cta {
+    position: relative;
+    z-index: 1;
+    padding: 56px 0 64px;
+    background: var(--surface);
+    border-bottom: 1px solid var(--line-color);
+}
+
+.transition-cta .container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 32px;
+}
+
+.transition-cta__link {
+    display: inline-flex;
+    align-items: center;
+    gap: 14px;
+    padding: 10px 4px;
+    color: var(--dark-color);
+    text-decoration: none;
+    font-weight: 620;
+    font-size: 1.02rem;
+    transition: color 180ms ease, transform 180ms ease;
+}
+
+.transition-cta__link:hover {
+    color: var(--aeterna-primary);
+    transform: translateY(-1px);
+}
+
+.transition-cta__label {
+    letter-spacing: 0.01em;
+}
+
+.transition-cta__arrow {
+    display: inline-grid;
+    place-items: center;
+    width: 30px;
+    height: 30px;
+    border-radius: 999px;
+    border: 1px solid rgba(33, 44, 56, 0.18);
+    background: rgba(251, 250, 247, 0.7);
+    color: var(--text-secondary);
+    font-size: 0.78rem;
+    transition: border-color 180ms ease, color 180ms ease, background 180ms ease;
+    animation: transitionArrowDrift 2.6s cubic-bezier(0.16, 1, 0.3, 1) infinite;
+}
+
+.transition-cta__link:hover .transition-cta__arrow {
+    border-color: var(--aeterna-primary);
+    color: var(--aeterna-primary);
+    background: rgba(63, 122, 101, 0.08);
+}
+
+.transition-cta__apps {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.transition-cta__app {
+    width: 38px;
+    height: 38px;
+    border-radius: 9px;
+    box-shadow:
+        0 6px 14px rgba(24, 32, 42, 0.12),
+        0 1px 0 rgba(255, 255, 255, 0.8) inset;
+    transition: transform 220ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.transition-cta__app:hover {
+    transform: translateY(-2px) scale(1.03);
+}
+
+@keyframes transitionArrowDrift {
+    0%,
+    100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(4px);
+    }
+}
+
+@media (max-width: 768px) {
+    .transition-cta {
+        padding: 36px 0 44px;
+    }
+
+    .transition-cta .container {
+        gap: 18px;
+    }
+
+    .transition-cta__link {
+        font-size: 0.92rem;
+        gap: 10px;
+    }
+
+    .transition-cta__arrow {
+        width: 26px;
+        height: 26px;
+        font-size: 0.7rem;
+    }
+
+    .transition-cta__app {
+        width: 30px;
+        height: 30px;
+        border-radius: 7px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .transition-cta__arrow {
+        animation: none !important;
+    }
+}
+
+/* =================================================================
+   First-fold design optimization
+   Refines the Aeterna featured section and the hero. Removes
+   AI-scaffold reflexes (numbered 01/02/03, tracked eyebrow, decorative
+   glow blob, decorative hero top line) and tightens typography.
+   ================================================================= */
+
+/* --- Aeterna: kicker row redesign --- */
+.skill-section--featured .skill-kicker-row {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 28px;
+    flex-wrap: wrap;
+}
+
+.skill-kicker-label {
+    color: var(--dark-color);
+    font-size: 0.96rem;
+    font-weight: 680;
+    line-height: 1;
+    letter-spacing: 0;
+}
+
+.skill-kicker-sep {
+    display: inline-block;
+    width: 1px;
+    height: 14px;
+    background: rgba(33, 44, 56, 0.18);
+}
+
+.skill-status {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    color: var(--aeterna-primary);
+    font-size: 0.84rem;
+    font-weight: 620;
+    line-height: 1;
+    letter-spacing: 0;
+}
+
+.skill-status__dot {
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: var(--aeterna-primary);
+    box-shadow: 0 0 0 0 rgba(63, 122, 101, 0.5);
+    animation: featuredBadgePulse 2.2s ease-in-out infinite;
+}
+
+/* Defensive hide for the old featured-badge element */
+.featured-badge {
+    display: none;
+}
+
+/* --- Aeterna: install command card (cleaner, terminal-style) --- */
+.skill-install {
+    background:
+        linear-gradient(135deg, rgba(251, 250, 247, 0.94), rgba(239, 245, 241, 0.84)),
+        rgba(251, 250, 247, 0.78);
+    box-shadow:
+        0 18px 40px rgba(49, 110, 104, 0.08),
+        0 1px 0 rgba(255, 255, 255, 0.82) inset;
+}
+
+.skill-install::before {
+    display: none;
+}
+
+.skill-install-header {
+    margin-bottom: 14px;
+    color: #5a6760;
+    font-size: 0.78rem;
+    font-weight: 650;
+}
+
+.skill-install-traffic {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    margin-right: 8px;
+    transform: translateY(-1px);
+}
+
+.skill-install-traffic span {
+    display: inline-block;
+    width: 9px;
+    height: 9px;
+    border-radius: 50%;
+    background: rgba(33, 44, 56, 0.12);
+}
+
+.skill-install-traffic span:nth-child(1) {
+    background: rgba(217, 95, 89, 0.55);
+}
+
+.skill-install-traffic span:nth-child(2) {
+    background: rgba(218, 165, 64, 0.55);
+}
+
+.skill-install-traffic span:nth-child(3) {
+    background: rgba(63, 122, 101, 0.62);
+}
+
+.skill-install code {
+    padding-top: 14px;
+    font-size: 0.92rem;
+}
+
+/* --- Aeterna: 3 points — replace 01/02/03 with category tags --- */
+.skill-points .skill-points__tag {
+    display: inline-flex;
+    align-items: center;
+    min-height: 26px;
+    margin-bottom: 16px;
+    padding: 4px 10px;
+    border: 1px solid rgba(49, 110, 104, 0.18);
+    border-radius: 6px;
+    background: rgba(251, 250, 247, 0.78);
+    color: #2f645b;
+    font-size: 0.72rem;
+    font-weight: 650;
+    line-height: 1;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+}
+
+/* Defensive hide for any leftover plain numbered spans */
+.skill-points article > span:not(.skill-points__tag) {
+    display: none;
+}
+
+/* --- Aeterna: typography balance --- */
+.skill-copy h2 {
+    text-wrap: balance;
+    letter-spacing: -0.012em;
+    max-width: 12em;
+}
+
+/* --- Hero: remove decorative top line --- */
+.hero::before {
+    display: none;
+}
+
+/* --- Hero: h1 balance, line length, sizing --- */
+.hero-content h1 {
+    max-width: 12em;
+    text-wrap: balance;
+    font-size: clamp(2.6rem, 5.4vw, 4.5rem);
+    line-height: 1.06;
+    letter-spacing: -0.012em;
+}
+
+/* --- Hero: subtitle balance --- */
+.hero-content p:not(.hero-eyebrow) {
+    max-width: 540px;
+    text-wrap: pretty;
+}
+
+/* --- Mobile polish for first fold --- */
+@media (max-width: 768px) {
+    .skill-install-header {
+        flex-wrap: wrap;
+        gap: 8px;
+    }
+
+    .skill-install-traffic {
+        margin-right: 4px;
+    }
+
+    .skill-kicker-row {
+        gap: 10px;
+    }
+
+    .skill-kicker-sep {
+        height: 12px;
+    }
+
+    .hero-content h1 {
+        max-width: none;
+    }
+}
+
+@media (max-width: 480px) {
+    .skill-install code {
+        font-size: 0.82rem;
+        line-height: 1.6;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .skill-status__dot {
+        animation: none !important;
+    }
+}
+
+/* =================================================================
+   Merged hero: brand intro + Aeterna featured in one section
+   ================================================================= */
+
+.hero {
+    min-height: 0;
+    padding: clamp(84px, 9vh, 116px) 0 clamp(96px, 10vh, 132px);
+}
+
+.hero .container {
+    display: block;
+}
+
+.hero-brand {
+    display: grid;
+    grid-template-columns: minmax(0, 1.08fr) minmax(0, 0.92fr);
+    gap: clamp(48px, 7vw, 88px);
+    align-items: center;
+    margin-bottom: clamp(140px, 16vh, 200px);
+}
+
+.hero-aeterna {
+    position: relative;
+    padding-top: clamp(72px, 8vh, 104px);
+    padding-bottom: clamp(64px, 8vh, 96px);
+    border-top: 1px solid var(--line-color);
+    background: linear-gradient(90deg, rgba(63, 122, 101, 0.05), transparent 34%);
+    margin: 0 calc(-1 * clamp(20px, 4vw, 48px));
+    padding-left: clamp(20px, 4vw, 48px);
+    padding-right: clamp(20px, 4vw, 48px);
+    border-radius: 12px;
+}
+
+.hero-aeterna-head {
+    display: grid;
+    grid-template-columns: minmax(0, 1.2fr) minmax(280px, 0.8fr);
+    gap: clamp(40px, 6vw, 88px);
+    align-items: start;
+    margin-bottom: clamp(48px, 5vh, 72px);
+}
+
+.hero-aeterna-meta {
+    max-width: 600px;
+}
+
+.hero-aeterna-meta .skill-kicker-row {
+    margin-bottom: 24px;
+}
+
+.hero-aeterna-meta h2 {
+    text-wrap: balance;
+    letter-spacing: -0.012em;
+    margin-bottom: 18px;
+    font-size: clamp(2.05rem, 4.4vw, 3.3rem);
+    line-height: 1.08;
+}
+
+.hero-aeterna-meta p {
+    max-width: 56ch;
+    margin: 0;
+    color: #43505b;
+    font-size: 1.04rem;
+    line-height: 1.78;
+}
+
+.hero-aeterna-card {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.hero-aeterna-card .skill-install {
+    width: 100%;
+}
+
+.hero-aeterna-card .skill-actions {
+    margin: 0;
+}
+
+.hero-aeterna .skill-points {
+    margin-top: 0;
+}
+
+/* On-load stagger for the Aeterna block */
+.hero-aeterna-head {
+    animation: heroRise 720ms cubic-bezier(0.22, 1, 0.36, 1) 220ms both;
+}
+
+.hero-welcome {
+    max-width: 480px;
+    margin: 4px 0 34px;
+    color: var(--text-secondary);
+    font-size: 1.02rem;
+    line-height: 1.62;
+    text-wrap: pretty;
+}
+
+.hero-welcome a {
+    color: var(--aeterna-primary, #2f645b);
+    font-weight: 620;
+    text-decoration: none;
+    border-bottom: 1px solid rgba(63, 122, 101, 0.32);
+    padding-bottom: 1px;
+    transition: border-color 180ms ease, color 180ms ease;
+}
+
+.hero-welcome a:hover {
+    color: #2a5549;
+    border-bottom-color: rgba(63, 122, 101, 0.6);
+}
+
+.hero-aeterna .skill-points article:nth-child(1) {
+    animation: heroRise 720ms cubic-bezier(0.22, 1, 0.36, 1) 300ms both;
+}
+
+.hero-aeterna .skill-points article:nth-child(2) {
+    animation: heroRise 720ms cubic-bezier(0.22, 1, 0.36, 1) 360ms both;
+}
+
+.hero-aeterna .skill-points article:nth-child(3) {
+    animation: heroRise 720ms cubic-bezier(0.22, 1, 0.36, 1) 420ms both;
+}
+
+@media (max-width: 992px) {
+    .hero-brand {
+        grid-template-columns: 1fr;
+        gap: 52px;
+        align-items: start;
+    }
+
+    .hero-aeterna {
+        margin: 0;
+        padding-left: 0;
+        padding-right: 0;
+        border-radius: 0;
+    }
+
+    .hero-aeterna-head {
+        grid-template-columns: 1fr;
+        gap: 36px;
+    }
+}
+
+@media (max-width: 768px) {
+    .hero {
+        padding: 76px 0 84px;
+    }
+
+    .hero-brand {
+        gap: 44px;
+        margin-bottom: 96px;
+    }
+
+    .hero-aeterna {
+        padding-top: 56px;
+        padding-bottom: 52px;
+    }
+
+    .hero-aeterna-head {
+        margin-bottom: 44px;
+    }
+
+    .hero-aeterna-meta h2 {
+        font-size: 2.1rem;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .hero-aeterna-head,
+    .hero-aeterna .skill-points article {
+        animation: none !important;
     }
 }

@@ -5,6 +5,7 @@ const translations = {
         // 导航
         nav: {
             apps: "我们的应用",
+            aeterna: "Aeterna",
             ondoku: "OnDoku 音读",
             linellae: "Linellae",
             recallbox: "RecallBox",
@@ -12,16 +13,39 @@ const translations = {
         },
         // Hero 区域
         hero: {
-            eyebrow: "一个面向知识工作者的信息秩序系统",
+            eyebrow: "让秩序，安静地到来",
             title: "让散落的信息回到秩序。",
             subtitle: "截图、词汇、链接与线索，在三个产品中形成清晰秩序。",
+            welcome: "新推出 Aeterna skill，您的 agent 共享记忆层",
             workflowBtn: "查看三个产品",
-            appsBtn: "查看应用"
+            aeternaBtn: "查看Aeterna"
         },
         // 应用概览
         appsOverview: {
             title: "我们的应用",
             subtitle: "三款围绕日常知识工作的独立应用"
+        },
+        aeterna: {
+            kickerLabel: "Aeterna",
+            featuredLabel: "最新推出",
+            title: "让 AI Agent 共享同一份长期记忆。",
+            transitionLabel: "查看我的app",
+            description: "Aeterna Memory 把用户确认保存的长期记忆写入 agent 中立的 Markdown 目录，让 Codex、Claude Code、Cursor 等运行时读取同一份上下文。",
+            primary: "安装 Skill",
+            secondary: "查看文档",
+            terminalLabel: "Skill install",
+            terminalMeta: "Node.js · 18+",
+            points: {
+                oneTag: "Shared",
+                oneTitle: "跨 agent 共享",
+                oneDesc: "多个 agent 指向同一个 AETERNA_HOME，就能读写同一份记忆。",
+                twoTag: "Portable",
+                twoTitle: "Markdown 优先",
+                twoDesc: "长期记忆、handoff、snapshot 与 policy 都是可迁移的 Markdown 文件。",
+                threeTag: "Lean",
+                threeTitle: "低 token 加载",
+                threeDesc: "用 load、snapshot、handoff 和 cadence 控制上下文成本。"
+            }
         },
         workflow: {
             kicker: "三个产品",
@@ -33,7 +57,7 @@ const translations = {
             understandTitle: "网页链接与资讯",
             understandDesc: "遇到文章、书签或 Hacker News 信息流时，提炼重点和上下文，减少收藏后的遗忘。",
             learnLabel: "OnDoku",
-            learnTitle: "词汇与长期学习",
+            learnTitle: "日语词汇与长期学习",
             learnDesc: "遇到需要反复记忆的读音和词汇时，把它们放进稳定的复习节奏。"
         },
         philosophy: {
@@ -87,21 +111,45 @@ const translations = {
         pageTitle: "Linellae Intelligence - Tools for Information and Learning",
         nav: {
             apps: "Our Apps",
+            aeterna: "Aeterna",
             ondoku: "OnDoku",
             linellae: "Linellae",
             recallbox: "RecallBox",
             privacy: "Privacy Policy"
         },
         hero: {
-            eyebrow: "An information order system for knowledge workers",
+            eyebrow: "Let order arrive quietly.",
             title: "Bring scattered information back into order.",
             subtitle: "Screenshots, vocabulary, links, and signals become clearer across three focused products.",
+            welcome: "New: Aeterna skill — a shared memory layer for your agents.",
             workflowBtn: "View three products",
-            appsBtn: "View apps"
+            aeternaBtn: "View Aeterna"
         },
         appsOverview: {
             title: "Our Apps",
             subtitle: "Three focused apps for everyday knowledge work"
+        },
+        aeterna: {
+            kickerLabel: "Aeterna",
+            featuredLabel: "Just launched",
+            title: "Shared long-term memory for AI agents.",
+            transitionLabel: "View my apps",
+            description: "Aeterna Memory writes approved durable memories into an agent-neutral Markdown directory, so Codex, Claude Code, Cursor, and other runtimes can read the same context.",
+            primary: "Install skill",
+            secondary: "Read docs",
+            terminalLabel: "Skill install",
+            terminalMeta: "Node.js · 18+",
+            points: {
+                oneTag: "Shared",
+                oneTitle: "Cross-agent sharing",
+                oneDesc: "Point multiple agents at the same AETERNA_HOME and they can read and write one shared memory.",
+                twoTag: "Portable",
+                twoTitle: "Markdown first",
+                twoDesc: "Durable memory, handoff, snapshot, and policy stay portable as plain Markdown files.",
+                threeTag: "Lean",
+                threeTitle: "Low-token loading",
+                threeDesc: "Use load, snapshot, handoff, and cadence to control context cost."
+            }
         },
         workflow: {
             kicker: "Three products",
@@ -113,7 +161,7 @@ const translations = {
             understandTitle: "Links and information streams",
             understandDesc: "When you save articles, bookmarks, or Hacker News signals, extract the key points and context before they become clutter.",
             learnLabel: "OnDoku",
-            learnTitle: "Vocabulary and long-term learning",
+            learnTitle: "Japanese vocabulary and long-term learning",
             learnDesc: "When a reading or word needs repetition, place it into a steady review rhythm."
         },
         philosophy: {
@@ -163,21 +211,45 @@ const translations = {
         pageTitle: "Linellae Intelligence - 情報整理と学習のためのツール",
         nav: {
             apps: "私たちのアプリ",
+            aeterna: "Aeterna",
             ondoku: "OnDoku 音読",
             linellae: "Linellae",
             recallbox: "RecallBox",
             privacy: "プライバシーポリシー"
         },
         hero: {
-            eyebrow: "知識労働者のための情報整理システム",
+            eyebrow: "秩序は、静かにやって来る。",
             title: "散らばった情報を、秩序ある形へ。",
             subtitle: "スクリーンショット、語彙、リンク、手がかりを、3つのプロダクトで整理された形へ。",
+            welcome: "新リリース: Aeterna skill —— agent の共有メモリ層。",
             workflowBtn: "3つのプロダクトを見る",
-            appsBtn: "アプリを見る"
+            aeternaBtn: "Aeterna を見る"
         },
         appsOverview: {
             title: "私たちのアプリ",
             subtitle: "日々の知識作業を支える3つのアプリ"
+        },
+        aeterna: {
+            kickerLabel: "Aeterna",
+            featuredLabel: "最新リリース",
+            title: "AI Agent が同じ長期記憶を共有するために。",
+            transitionLabel: "アプリを見る",
+            description: "Aeterna Memory は、ユーザーが保存を承認した長期記憶を agent 中立の Markdown ディレクトリに書き込み、Codex、Claude Code、Cursor などが同じ文脈を読めるようにします。",
+            primary: "Skill をインストール",
+            secondary: "ドキュメントを見る",
+            terminalLabel: "Skill install",
+            terminalMeta: "Node.js · 18+",
+            points: {
+                oneTag: "Shared",
+                oneTitle: "Agent 間で共有",
+                oneDesc: "複数の agent が同じ AETERNA_HOME を参照すれば、同じ記憶を読み書きできます。",
+                twoTag: "Portable",
+                twoTitle: "Markdown 優先",
+                twoDesc: "長期記憶、handoff、snapshot、policy は移行しやすい Markdown ファイルです。",
+                threeTag: "Lean",
+                threeTitle: "低 token 読み込み",
+                threeDesc: "load、snapshot、handoff、cadence でコンテキストコストを制御します。"
+            }
         },
         workflow: {
             kicker: "3つのプロダクト",
@@ -189,7 +261,7 @@ const translations = {
             understandTitle: "リンクと情報流",
             understandDesc: "記事、ブックマーク、Hacker News の情報を保存するとき、要点と文脈を抽出して埋もれにくくします。",
             learnLabel: "OnDoku",
-            learnTitle: "語彙と長期学習",
+            learnTitle: "日本語語彙と長期学習",
             learnDesc: "繰り返し覚えたい読みや語彙を、安定した復習リズムに置きます。"
         },
         philosophy: {
@@ -261,6 +333,7 @@ function updatePageContent() {
     // 更新导航
     const navElements = {
         'nav-apps': t.nav.apps,
+        'nav-aeterna': t.nav.aeterna,
         'nav-ondoku': t.nav.ondoku,
         'nav-linellae': t.nav.linellae,
         'nav-recallbox': t.nav.recallbox,
@@ -293,20 +366,49 @@ function updatePageContent() {
     const heroTitle = document.getElementById('hero-title');
     const heroEyebrow = document.getElementById('hero-eyebrow');
     const heroSubtitle = document.getElementById('hero-subtitle');
+    const heroWelcome = document.getElementById('hero-welcome');
     const workflowBtn = document.getElementById('hero-workflow-btn');
-    const appsBtn = document.getElementById('hero-apps-btn');
-    
+    const aeternaBtn = document.getElementById('hero-aeterna-btn');
+
     if (heroEyebrow) heroEyebrow.textContent = t.hero.eyebrow;
     if (heroTitle) heroTitle.textContent = t.hero.title;
     if (heroSubtitle) heroSubtitle.textContent = t.hero.subtitle;
+    if (heroWelcome) heroWelcome.textContent = t.hero.welcome;
     if (workflowBtn) workflowBtn.textContent = t.hero.workflowBtn;
-    if (appsBtn) appsBtn.textContent = t.hero.appsBtn;
+    if (aeternaBtn) aeternaBtn.textContent = t.hero.aeternaBtn;
     
     // 更新应用概览
     const appsTitle = document.getElementById('apps-title');
     const appsSubtitle = document.getElementById('apps-subtitle');
     if (appsTitle) appsTitle.textContent = t.appsOverview.title;
     if (appsSubtitle) appsSubtitle.textContent = t.appsOverview.subtitle;
+
+    // 更新 Aeterna Skill 区域
+    const aeternaElements = {
+        'aeterna-kicker-label': t.aeterna.kickerLabel,
+        'aeterna-featured-label': t.aeterna.featuredLabel,
+        'transition-cta-label': t.aeterna.transitionLabel,
+        'aeterna-title': t.aeterna.title,
+        'aeterna-description': t.aeterna.description,
+        'aeterna-primary-link': t.aeterna.primary,
+        'aeterna-secondary-link': t.aeterna.secondary,
+        'aeterna-terminal-label': t.aeterna.terminalLabel,
+        'aeterna-terminal-meta': t.aeterna.terminalMeta,
+        'aeterna-point-one-tag': t.aeterna.points.oneTag,
+        'aeterna-point-one-title': t.aeterna.points.oneTitle,
+        'aeterna-point-one-desc': t.aeterna.points.oneDesc,
+        'aeterna-point-two-tag': t.aeterna.points.twoTag,
+        'aeterna-point-two-title': t.aeterna.points.twoTitle,
+        'aeterna-point-two-desc': t.aeterna.points.twoDesc,
+        'aeterna-point-three-tag': t.aeterna.points.threeTag,
+        'aeterna-point-three-title': t.aeterna.points.threeTitle,
+        'aeterna-point-three-desc': t.aeterna.points.threeDesc
+    };
+
+    Object.keys(aeternaElements).forEach(key => {
+        const element = document.getElementById(key);
+        if (element) element.textContent = aeternaElements[key];
+    });
 
     // 更新 Workflow 区域
     const workflowElements = {

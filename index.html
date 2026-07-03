@@ -21,6 +21,7 @@
             </div>
             <nav aria-label="Primary navigation">
                 <ul>
+                    <li><a href="#aeterna" id="nav-aeterna">Aeterna</a></li>
                     <li><a href="#recallbox" id="nav-recallbox">RecallBox</a></li>
                     <li><a href="#ondoku" id="nav-ondoku">OnDoku 音读</a></li>
                     <li><a href="#linellae" id="nav-linellae">Linellae</a></li>
@@ -50,28 +51,81 @@
         </div>
     </header>
 
-    <section class="hero">
+    <section class="hero" id="hero">
         <div class="container">
-            <div class="hero-content">
-                <p class="hero-eyebrow" id="hero-eyebrow">一个面向知识工作者的信息秩序系统</p>
-                <h1 id="hero-title">让散落的信息回到秩序。</h1>
-                <p id="hero-subtitle">截图、词汇、链接与线索，在三个产品中形成清晰秩序。</p>
-                <div class="hero-buttons">
-                    <a href="#workflow" class="btn btn-primary" id="hero-workflow-btn">查看三个产品</a>
-                    <a href="#recallbox" class="btn btn-secondary" id="hero-apps-btn">查看应用</a>
+            <div class="hero-brand">
+                <div class="hero-content">
+                    <p class="hero-eyebrow" id="hero-eyebrow">让秩序，安静地到来</p>
+                    <h1 id="hero-title">让散落的信息回到秩序。</h1>
+                    <p class="hero-welcome" id="hero-welcome">新推出 Aeterna skill，您的 agent 共享记忆层</p>
+                    <div class="hero-buttons">
+                        <a href="#workflow" class="btn btn-primary" id="hero-workflow-btn">查看三个产品</a>
+                        <a href="#aeterna" class="btn btn-secondary" id="hero-aeterna-btn">查看Aeterna</a>
+                    </div>
+                </div>
+                <div class="hero-image" aria-label="Linellae 智能应用图标">
+                    <div class="app-icons">
+                        <a href="#recallbox" class="app-icon-link" aria-label="查看 RecallBox">
+                            <img src="images/recallbox.png" alt="RecallBox" class="app-icon">
+                        </a>
+                        <a href="#ondoku" class="app-icon-link" aria-label="查看 OnDoku 音读">
+                            <img src="images/ondoku.png" alt="OnDoku 音读" class="app-icon">
+                        </a>
+                        <a href="#linellae" class="app-icon-link" aria-label="查看 Linellae">
+                            <img src="images/iTunesArtwork@2x.png" alt="Linellae" class="app-icon">
+                        </a>
+                    </div>
                 </div>
             </div>
-            <div class="hero-image" aria-label="Linellae 智能应用图标">
-                <div class="app-icons">
-                    <a href="#recallbox" class="app-icon-link" aria-label="查看 RecallBox">
-                        <img src="images/recallbox.png" alt="RecallBox" class="app-icon">
-                    </a>
-                    <a href="#ondoku" class="app-icon-link" aria-label="查看 OnDoku 音读">
-                        <img src="images/ondoku.png" alt="OnDoku 音读" class="app-icon">
-                    </a>
-                    <a href="#linellae" class="app-icon-link" aria-label="查看 Linellae">
-                        <img src="images/iTunesArtwork@2x.png" alt="Linellae" class="app-icon">
-                    </a>
+
+            <div class="hero-aeterna" id="aeterna" aria-labelledby="aeterna-title">
+                <div class="hero-aeterna-head">
+                    <div class="hero-aeterna-meta">
+                        <div class="skill-kicker-row">
+                            <img src="images/aeterna-icon-handdrawn.png" alt="" class="skill-icon" aria-hidden="true">
+                            <span class="skill-kicker-label" id="aeterna-kicker-label">Aeterna</span>
+                            <span class="skill-kicker-sep" aria-hidden="true"></span>
+                            <span class="skill-status">
+                                <span class="skill-status__dot" aria-hidden="true"></span>
+                                <span id="aeterna-featured-label">最新推出</span>
+                            </span>
+                        </div>
+                        <h2 id="aeterna-title">让 AI Agent 共享同一份长期记忆。</h2>
+                        <p id="aeterna-description">Aeterna Memory 把用户确认保存的长期记忆写入 agent 中立的 Markdown 目录，让 Codex、Claude Code、Cursor 等运行时读取同一份上下文。</p>
+                    </div>
+                    <div class="hero-aeterna-card">
+                        <div class="skill-install" aria-label="Aeterna Memory install command">
+                            <div class="skill-install-header">
+                                <span class="skill-install-traffic" aria-hidden="true">
+                                    <span></span><span></span><span></span>
+                                </span>
+                                <span id="aeterna-terminal-label">Skill install</span>
+                                <span id="aeterna-terminal-meta">Node.js · 18+</span>
+                            </div>
+                            <code id="aeterna-command">npx skills add https://github.com/luome/Aeterna-Memory</code>
+                        </div>
+                        <div class="skill-actions">
+                            <a href="https://github.com/luome/Aeterna-Memory" class="btn btn-primary" id="aeterna-primary-link">安装 Skill</a>
+                            <a href="https://github.com/luome/Aeterna-Memory#中文" class="btn btn-secondary" id="aeterna-secondary-link">查看文档</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="skill-points" aria-label="Aeterna Memory highlights">
+                    <article>
+                        <span class="skill-points__tag" id="aeterna-point-one-tag">Shared</span>
+                        <h3 id="aeterna-point-one-title">跨 agent 共享</h3>
+                        <p id="aeterna-point-one-desc">多个 agent 指向同一个 AETERNA_HOME，就能读写同一份记忆。</p>
+                    </article>
+                    <article>
+                        <span class="skill-points__tag" id="aeterna-point-two-tag">Portable</span>
+                        <h3 id="aeterna-point-two-title">Markdown 优先</h3>
+                        <p id="aeterna-point-two-desc">长期记忆、handoff、snapshot 与 policy 都是可迁移的 Markdown 文件。</p>
+                    </article>
+                    <article>
+                        <span class="skill-points__tag" id="aeterna-point-three-tag">Lean</span>
+                        <h3 id="aeterna-point-three-title">低 token 加载</h3>
+                        <p id="aeterna-point-three-desc">用 load、snapshot、handoff 和 cadence 控制上下文成本。</p>
+                    </article>
                 </div>
             </div>
         </div>

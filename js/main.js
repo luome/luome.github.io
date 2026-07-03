@@ -4,7 +4,7 @@ document.addEventListener('DOMContentLoaded', function() {
     root.classList.add('js-ready');
 
     // Overdrive: scroll progress and section choreography.
-    const sections = Array.from(document.querySelectorAll('.workflow-section, .app-section'));
+    const sections = Array.from(document.querySelectorAll('.hero, .workflow-section, .app-section'));
     const sectionNavLinks = Array.from(document.querySelectorAll('nav a[href^="#"]'));
     let scrollFrame = null;
 
@@ -185,8 +185,10 @@ document.addEventListener('DOMContentLoaded', function() {
             const targetElement = document.querySelector(targetId);
             if(targetElement) {
                 const scrollToTarget = function() {
+                    const rect = targetElement.getBoundingClientRect();
+                    const targetTop = rect.top + window.scrollY;
                     window.scrollTo({
-                        top: targetElement.offsetTop - 80,
+                        top: targetTop - 80,
                         behavior: prefersReducedMotion ? 'auto' : 'smooth'
                     });
                 };
