@@ -117,6 +117,10 @@
             position: relative;
         }
 
+        .privacy-content .filing-id {
+            overflow-wrap: anywhere;
+        }
+
         .privacy-content ul li::marker {
             color: var(--text-secondary);
         }
@@ -252,7 +256,7 @@
         
             <div class="highlight-box">
                 <h3>重要说明</h3>
-                <p><strong>RecallBox 是一款智能截图管理与知识整理应用。我们高度重视您的隐私，当您使用 AI 功能时，相关截图或文本会上传至 Linellae 服务器进行分析处理，并通过硅基流动（SiliconFlow）提供的模型服务完成 AI 推理。上传数据最多保留 7 天后删除，不会用于训练 AI 模型。</strong></p>
+                <p><strong>使用 AI 功能时，RecallBox 会将分析所需的内容上传至 Linellae 服务器，再由阿里云百炼提供的通义千问大模型进行分析。Linellae 服务器最多保留原始上传数据 7 天。RecallBox 和阿里云百炼均不会将您的数据用于模型训练。</strong></p>
             </div>
 
             <div class="section-divider"></div>
@@ -262,50 +266,54 @@
             <p>我们采用<strong>隐私优先</strong>的设计理念，确保您的数据在处理过程中得到最大程度的保护。</p>
 
             <h2>我们收集哪些数据</h2>
-            <p>当您使用 AI 分析功能时，RecallBox 会收集以下数据：</p>
+            <p>使用 AI 功能时，发送的数据取决于您选择的功能和导入的内容。</p>
             <ul>
-                <li><strong>截图图像</strong> — 您主动选择或通过 Shortcuts 导入、授权应用访问的截图图片。</li>
-                <li><strong>文字内容</strong> — 您授权应用读取的剪切板文字内容（仅在您主动触发 AI 分析时）。</li>
+                <li><strong>截图与文字</strong> — 应用会在设备上识别截图文字。识别出的文字不足时，应用可能会发送截图进行图片识别。文字分析还会使用您导入或从剪贴板提交的文本。</li>
+                <li><strong>链接</strong> — 分析网页时，会使用您提交的网址和读取到的网页内容。</li>
+                <li><strong>录制文章</strong> — 应用在设备上识别文字和版面信息，发送这些信息以还原文章，不上传录屏视频或画面。</li>
+                <li><strong>内容来源与时间</strong> — 分析时可能会使用来源应用和采集时间，帮助理解上下文和相对日期。</li>
             </ul>
-            <p>以上数据均仅在您主动触发 AI 功能时才会被收集，应用不会在后台静默上传任何内容。知识卡片、标签、待办事项等所有本地数据完全存储在您的设备上，不会上传至服务器。</p>
 
             <h2>如何收集与传输</h2>
-            <p>当您使用 AI 分析功能时，相关截图或文字内容将通过 HTTPS 加密连接上传至 <strong>Linellae 服务器</strong>进行处理。具体流程如下：</p>
-            <ul>
-                <li>您在应用内主动触发 AI 分析（例如：生成知识卡片、分析截图内容）。</li>
-                <li>应用将所选截图或文字通过加密连接上传至 Linellae 服务器。</li>
-                <li>服务器调用 AI 模型完成分析，将结构化结果返回给您的设备。</li>
-                <li>分析结果（如知识卡片内容）存储于您的本地设备，原始上传数据在服务器上最多保留 <strong>7 天</strong>后自动删除。</li>
-            </ul>
+            <p>RecallBox 通过 HTTPS 将分析所需的数据发送至 Linellae 服务器。服务器调用阿里云百炼的千问模型，并将分析结果返回您的设备。您可以在下方查看各服务接收的数据及其用途。</p>
 
             <h2>数据使用目的</h2>
-            <p>我们收集的截图与文字数据仅用于以下目的：</p>
+            <p>我们使用上述数据完成以下任务。</p>
             <ul>
                 <li><strong>AI 内容分析</strong> — 识别截图中的文本、时间、日期、主题等信息。</li>
+                <li><strong>网页与文章整理</strong> — 提取网页要点，还原录制文章中可见的原文。</li>
                 <li><strong>知识卡片生成</strong> — 将截图转化为结构化的知识卡片，包含标题、标签和摘要。</li>
                 <li><strong>时间与日程识别</strong> — 从截图中提取时间线索，自动创建待办与提醒。</li>
-                <li><strong>剪切板内容分析</strong> — 评估文字内容的知识价值，辅助决策是否保存。</li>
+                <li><strong>剪贴板内容分析</strong> — 评估文字内容的知识价值，辅助决策是否保存。</li>
             </ul>
             <p><strong>您的数据不会用于任何其他商业目的，也不会用于训练 AI 模型。</strong></p>
 
             <h2>第三方服务与数据共享</h2>
-            <p>为了提供 AI 推理能力，Linellae 服务器会将您上传的截图或文字转发至以下第三方服务：</p>
+            <h3>阿里云百炼（Alibaba Cloud Model Studio）</h3>
+            <p>Linellae 服务器会将分析所需的文字、图片、网页内容及相关上下文发送至阿里云百炼。通义千问大模型（<strong>qwen3.8-flash</strong>）负责文本分析和图片识别，帮助提取关键信息、生成知识卡片和提醒。</p>
+            <p>根据<a href="https://help.aliyun.com/zh/model-studio/privacy-notice" target="_blank" rel="noopener noreferrer">阿里云百炼隐私说明</a>，百炼会依法存储模型调用产生的数据，不会将您的数据用于模型训练。下文所述的 7 天保留期限仅适用于 Linellae 服务器。</p>
+
+            <h3>千问算法与大模型备案公示</h3>
+            <p>以下为 RecallBox 调用的千问算法和通义千问大模型的备案信息，可在<a href="https://help.aliyun.com/zh/model-studio/model-filing-information-publicity" target="_blank" rel="noopener noreferrer">阿里云百炼模型备案信息公示</a>中核对。</p>
             <ul>
-                <li>
-                    <strong>硅基流动（SiliconFlow）</strong> — <a href="https://siliconflow.cn" target="_blank" rel="noopener noreferrer">https://siliconflow.cn</a><br>
-                    SiliconFlow 为本应用提供大语言模型（LLM）API 推理服务，用于分析截图内容、生成知识卡片摘要等 AI 功能。数据传输符合其隐私政策及数据处理协议，您可访问其官网查阅相关条款。
-                </li>
+                <li><strong>算法备案</strong> — 千问 · 达摩院交互式多能型合成算法<br>
+                    <span class="filing-id">网信算备330110507206401230035号</span></li>
+                <li><strong>大模型备案</strong> — 通义千问大模型<br>
+                    <span class="filing-id">ZheJiang-TongYiQianWen-20230901</span></li>
             </ul>
-            <p>除上述服务外，我们<strong>不会</strong>将您的数据共享给任何其他第三方，也不会将数据出售、出租或用于广告目的。</p>
+
+            <h3>Jina Reader 网页读取服务</h3>
+            <p>分析链接时，Linellae 服务器会将您提交的网址发送给 Jina Reader 以读取网页内容。请避免提交含有私人访问凭证的链接。</p>
+            <p>我们不会出售、出租您的数据，也不会将其用于广告。</p>
 
             <h2>数据保护措施与保留期限</h2>
             <p>我们采取以下措施保护您的数据安全：</p>
             <ul>
                 <li><strong>加密传输</strong> — 所有数据传输均通过 HTTPS 加密连接进行。</li>
                 <li><strong>最小化数据原则</strong> — 仅传输 AI 分析所需的必要内容，不传输多余信息。</li>
-                <li><strong>保留期限</strong> — 上传至 Linellae 服务器的数据最多保留 <strong>7 天</strong>，之后自动永久删除。</li>
+                <li><strong>保留期限</strong> — Linellae 服务器最多保留原始上传数据 <strong>7 天</strong>，之后自动永久删除。</li>
                 <li><strong>不用于训练</strong> — 您的截图和文字数据<strong>不会</strong>被用于训练任何 AI 模型。</li>
-                <li><strong>本地优先</strong> — 分析结果存储于您的本地设备，知识卡片等数据不会同步至云端。</li>
+                <li><strong>本地优先</strong> — 分析结果保存在设备上。如果启用了 iCloud 同步，知识卡片等数据也会通过您的 iCloud 账户同步。</li>
             </ul>
 
             <h2>网络连接的其他场景</h2>
@@ -316,19 +324,19 @@
                 <li><strong>App Store 连接</strong> — 用于购买或链接到 App Store 页面。</li>
             </ul>
 
-            <h2>剪切板监控</h2>
-            <p>RecallBox 提供剪切板监控功能，帮助您快速保存重要内容：</p>
+            <h2>剪贴板监控</h2>
+            <p>RecallBox 提供剪贴板监控功能，帮助您快速保存重要内容：</p>
             <ul>
-                <li>剪切板监控默认仅在您的设备本地运行，不会自动上传剪切板内容至服务器。</li>
+                <li>剪贴板监控默认仅在您的设备本地运行，不会自动上传剪贴板内容至服务器。</li>
                 <li>当您复制文本时，应用会在本地判断是否提示保存，无需联网。</li>
-                <li>只有在您主动触发 AI 分析剪切板内容时，相关文字才会上传至服务器处理，且最多保留 7 天后删除。</li>
+                <li>只有在您主动触发 AI 分析剪贴板内容时，相关文字才会上传至 Linellae 服务器处理。</li>
             </ul>
 
             <h2>您的权利</h2>
             <p>您对您的数据拥有完全的控制权：</p>
             <ul>
                 <li>您可以随时在系统设置中撤销照片库访问权限。</li>
-                <li>您可以随时关闭剪切板监控功能。</li>
+                <li>您可以随时关闭剪贴板监控功能。</li>
                 <li>您可以随时删除应用及其所有本地数据。</li>
                 <li>您可以选择不使用需要网络连接的 AI 功能，所有本地功能不受影响。</li>
                 <li>您可以随时导出或删除您的知识卡片和待办事项。</li>
@@ -338,20 +346,19 @@
             <h2>我们的承诺</h2>
             <p>RecallBox 的创作者和您一样重视隐私。我们承诺：</p>
             <ul>
-                <li>上传的截图与文字仅用于 AI 分析，<strong>服务器数据最多保留 7 天后自动删除</strong>。</li>
+                <li>Linellae 服务器仅将分析所需的内容发送至阿里云百炼。</li>
                 <li><strong>不会将您的数据用于训练 AI 模型</strong>。</li>
-                <li>仅与提供核心 AI 推理服务的 SiliconFlow 共享必要数据，不会向其他第三方披露。</li>
-                <li>不会将您的数据用于广告、分析或任何商业目的。</li>
+                <li>不会将您的数据用于广告或其他商业目的。</li>
             </ul>
 
             <div class="highlight-box">
                 <h3>总结</h3>
-                <p>RecallBox 采用"隐私优先"的设计理念。当您使用 AI 功能时，相关截图或文字会上传至 Linellae 服务器，并通过 <a href="https://siliconflow.cn" target="_blank" rel="noopener noreferrer">硅基流动（SiliconFlow）</a> 的模型 API 完成 AI 推理。上传数据<strong>最多保留 7 天后自动删除，不用于训练模型</strong>，分析结果仅存储于您的本地设备。您可以放心使用本应用享受智能截图管理和知识整理体验。</p>
+                <p>您可以选择是否使用 AI 功能。使用这些功能时，Linellae 服务器会调用阿里云百炼的通义千问大模型。您可以在 RecallBox 设置中的“AI 数据使用说明”查看数据接收方、使用目的和备案信息。</p>
             </div>
 
             <div class="section-divider"></div>
 
-            <p class="last-updated">最后更新日期：2026年2月</p>
+            <p class="last-updated">最后更新日期：2026年12月22日</p>
             
             <a href="index.html" class="back-to-home">返回首页</a>
         </div>
